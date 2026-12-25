@@ -1,0 +1,147 @@
+part,group,alloy,stock,OD_mm,wall_mm,axis_length_mm,thickness_mm,outline_mm,end1,end2,axis_or_center_mm,qty,kg
+001 aft knuckle,Cage,6061,tube,30.0,2.0,135.222,,,"cope reference continuous rollover bow OD42 axis 77.8 deg offset 0.0, tail upper tie OD30 axis 79.5 deg offset 0.0",cope reference root OD76 axis 89.2 deg offset 0.0,"[[-960.0, -106.0, 702.0], [-860.0, -108.0, 611.0]]",1,0.06423
+002 aft knuckle,Cage,6061,tube,30.0,2.0,135.222,,,"cope reference continuous rollover bow OD42 axis 77.8 deg offset 0.0, tail upper tie OD30 axis 79.5 deg offset 0.0",cope reference root OD76 axis 89.2 deg offset 0.0,"[[-960.0, 106.0, 702.0], [-860.0, 108.0, 611.0]]",1,0.06423
+003 aft shear,Cage,6061,tube,30.0,2.0,219.217,,,"cope reference lower longeron OD48 axis 46.2 deg offset 0.0, lower longeron OD48 axis 47.8 deg offset 0.0",cope reference tail lower tie OD30 axis 87.9 deg offset 0.0,"[[-901.0, -88.0, 379.0], [-938.0, -94.05298013245033, 594.9867549668875]]",1,0.10413
+004 aft shear,Cage,6061,tube,30.0,2.0,219.217,,,"cope reference lower longeron OD48 axis 46.2 deg offset 0.0, lower longeron OD48 axis 47.8 deg offset 0.0",cope reference tail lower tie OD30 axis 87.9 deg offset 0.0,"[[-901.0, 88.0, 379.0], [-938.0, 94.05298013245033, 594.9867549668875]]",1,0.10413
+005 brow cross tie,Cage,6061,tube,30.0,2.0,142.818,,,"cope reference continuous rollover bow OD42 axis 81.8 deg offset 0.0, continuous rollover bow OD42 axis 85.2 deg offset 0.0",miter 6.14 deg off square,"[[635.0, -142.0, 782.0], [648.0, 0.0, 790.0]]",1,0.06784
+006 brow cross tie,Cage,6061,tube,30.0,2.0,142.818,,,miter 6.14 deg off square,"cope reference continuous rollover bow OD42 axis 81.8 deg offset 0.0, continuous rollover bow OD42 axis 85.2 deg offset 0.0","[[648.0, 0.0, 790.0], [635.0, 142.0, 782.0]]",1,0.06784
+007 bucket diagonal,Cage,6061,tube,30.0,2.0,812.161,,,"cope reference shoulder rail OD42 axis 41.0 deg offset 0.0, shoulder rail OD42 axis 51.3 deg offset 0.0","cope reference rising knee brace OD30 axis 76.5 deg offset 0.0, lower longeron OD48 axis 49.5 deg offset 3.6","[[-490.0, -184.0, 644.0], [49.0, -258.0, 41.0]]",1,0.38578
+008 bucket diagonal,Cage,6061,tube,30.0,2.0,812.161,,,"cope reference shoulder rail OD42 axis 41.0 deg offset 0.0, shoulder rail OD42 axis 51.3 deg offset 0.0","cope reference rising knee brace OD30 axis 76.5 deg offset 0.0, lower longeron OD48 axis 49.5 deg offset 3.6","[[-490.0, 184.0, 644.0], [49.0, 258.0, 41.0]]",1,0.38578
+009 heel brace,Cage,6061,tube,30.0,2.0,296.948,,,cope reference lower longeron OD48 axis 52.7 deg offset 8.2,cope reference root OD76 axis 84.6 deg offset 0.0,"[[725.0, -138.0, 100.0], [860.0, -110.0, 363.0]]",1,0.14105
+010 heel brace,Cage,6061,tube,30.0,2.0,296.948,,,cope reference lower longeron OD48 axis 52.7 deg offset 8.2,cope reference root OD76 axis 84.6 deg offset 0.0,"[[725.0, 138.0, 100.0], [860.0, 110.0, 363.0]]",1,0.14105
+011 keel cross tie,Cage,6061,tube,30.0,2.0,108.0,,,"cope reference lower longeron OD48 axis 83.8 deg offset 0.0, tail lower tie OD30 axis 80.1 deg offset 0.0","cope reference lower longeron OD48 axis 83.8 deg offset 0.0, tail lower tie OD30 axis 80.1 deg offset 0.0","[[-1162.0, -54.0, 549.0], [-1162.0, 54.0, 549.0]]",1,0.0513
+012 keel cross tie,Cage,6061,tube,30.0,2.0,402.0,,,"cope reference lower longeron OD48 axis 75.3 deg offset 0.0, lower longeron OD48 axis 79.0 deg offset 0.0","cope reference lower longeron OD48 axis 75.3 deg offset 0.0, lower longeron OD48 axis 79.0 deg offset 0.0","[[-555.0, -201.0, 122.0], [-555.0, 201.0, 122.0]]",1,0.19095
+013 keel cross tie,Cage,6061,tube,32,8,490.0,,,"cope reference lower longeron OD48 axis 79.0 deg offset 0.0, lower longeron OD48 axis 87.1 deg offset 0.0","cope reference lower longeron OD48 axis 79.0 deg offset 0.0, lower longeron OD48 axis 87.1 deg offset 0.0","[[-340.0, -245.0, 48.0], [-340.0, 245.0, 48.0]]",1,0.79801
+014 keel cross tie,Cage,6061,tube,32,8,490.0,,,"cope reference lower longeron OD48 axis 74.6 deg offset 0.0, lower longeron OD48 axis 88.1 deg offset 0.0","cope reference lower longeron OD48 axis 74.6 deg offset 0.0, lower longeron OD48 axis 88.1 deg offset 0.0","[[369.0, -245.0, 48.0], [369.0, 245.0, 48.0]]",1,0.79801
+015 keel cross tie,Cage,6061,tube,30.0,2.0,210.0,,,"cope reference lower longeron OD48 axis 74.9 deg offset 0.0, lower longeron OD48 axis 81.8 deg offset 0.0","cope reference lower longeron OD48 axis 74.9 deg offset 0.0, lower longeron OD48 axis 81.8 deg offset 0.0","[[877.0, -105.0, 127.0], [877.0, 105.0, 127.0]]",1,0.09975
+016 keel cross tie,Cage,6061,tube,30.0,2.0,134.0,,,"cope reference lower longeron OD48 axis 81.8 deg offset 0.0, nose return OD30 axis 83.1 deg offset 0.0","cope reference lower longeron OD48 axis 81.8 deg offset 0.0, nose return OD30 axis 83.1 deg offset 0.0","[[1134.0, -67.0, 180.0], [1134.0, 67.0, 180.0]]",1,0.06365
+017 nose edge,Cage,6061,tube,30.0,2.0,227.706,,,"cope reference continuous rollover bow OD42 axis 3.6 deg offset 0.0, toe tie OD30 axis 80.3 deg offset 0.0",cope reference nose return OD30 axis 85.9 deg offset 0.0,"[[1040.0, -82.0, 455.0], [1220.0, -47.0, 320.0]]",1,0.10816
+018 nose edge,Cage,6061,tube,30.0,2.0,227.706,,,"cope reference continuous rollover bow OD42 axis 3.6 deg offset 0.0, toe tie OD30 axis 80.3 deg offset 0.0",cope reference nose return OD30 axis 85.9 deg offset 0.0,"[[1040.0, 82.0, 455.0], [1220.0, 47.0, 320.0]]",1,0.10816
+019 nose return,Cage,6061,tube,30.0,2.0,165.517,,,cope reference nose edge OD30 axis 85.9 deg offset 0.0,"cope reference lower longeron OD48 axis 46.4 deg offset 0.0, keel cross tie OD30 axis 83.1 deg offset 0.0","[[1220.0, -47.0, 320.0], [1134.0, -67.0, 180.0]]",1,0.07862
+020 nose return,Cage,6061,tube,30.0,2.0,165.517,,,cope reference nose edge OD30 axis 85.9 deg offset 0.0,"cope reference lower longeron OD48 axis 46.4 deg offset 0.0, keel cross tie OD30 axis 83.1 deg offset 0.0","[[1220.0, 47.0, 320.0], [1134.0, 67.0, 180.0]]",1,0.07862
+021 rear cross brace,Cage,6061,tube,30.0,2.0,583.776,,,cope reference root OD76 axis 80.8 deg offset 0.0,"cope reference lower longeron OD48 axis 21.7 deg offset 0.0, lower longeron OD48 axis 38.5 deg offset 0.0","[[-860.0, -108.0, 611.0], [-555.0, -201.0, 122.0]]",1,0.2773
+022 rear cross brace,Cage,6061,tube,30.0,2.0,583.776,,,cope reference root OD76 axis 80.8 deg offset 0.0,"cope reference lower longeron OD48 axis 21.7 deg offset 0.0, lower longeron OD48 axis 38.5 deg offset 0.0","[[-860.0, 108.0, 611.0], [-555.0, 201.0, 122.0]]",1,0.2773
+023 rising knee brace,Cage,6061,tube,30.0,2.0,596.109,,,"cope reference bucket diagonal OD30 axis 76.5 deg offset 0.0, lower longeron OD48 axis 54.0 deg offset 3.6","cope reference shoulder rail OD42 axis 62.3 deg offset 0.0, shoulder rail OD42 axis 75.6 deg offset 0.0","[[49.0, -258.0, 41.0], [390.0, -182.0, 524.0]]",1,0.28316
+024 rising knee brace,Cage,6061,tube,30.0,2.0,596.109,,,"cope reference bucket diagonal OD30 axis 76.5 deg offset 0.0, lower longeron OD48 axis 54.0 deg offset 3.6","cope reference shoulder rail OD42 axis 62.3 deg offset 0.0, shoulder rail OD42 axis 75.6 deg offset 0.0","[[49.0, 258.0, 41.0], [390.0, 182.0, 524.0]]",1,0.28316
+025 tail lower tie,Cage,6061,tube,30.0,2.0,312.992,,,"cope reference lower longeron OD48 axis 44.4 deg offset 0.0, keel cross tie OD30 axis 80.1 deg offset 0.0",cope reference root OD76 axis 80.1 deg offset 0.0,"[[-1162.0, -54.0, 549.0], [-860.0, -108.0, 611.0]]",1,0.14867
+026 tail lower tie,Cage,6061,tube,30.0,2.0,312.992,,,"cope reference lower longeron OD48 axis 44.4 deg offset 0.0, keel cross tie OD30 axis 80.1 deg offset 0.0",cope reference root OD76 axis 80.1 deg offset 0.0,"[[-1162.0, 54.0, 549.0], [-860.0, 108.0, 611.0]]",1,0.14867
+027 tail spine,Cage,6061,tube,30.0,2.0,229.709,,,cope reference tail vee OD30 axis 70.2 deg offset 19.2,miter 8.77 deg off square,"[[-1210.0, -88.0, 713.0], [-984.0, -91.0, 672.0]]",1,0.10911
+028 tail spine,Cage,6061,tube,30.0,2.0,139.632,,,miter 8.77 deg off square,cope reference root OD76 axis 81.8 deg offset 0.0,"[[-984.0, -91.0, 672.0], [-860.0, -111.0, 611.0]]",1,0.06633
+029 tail spine,Cage,6061,tube,30.0,2.0,229.709,,,cope reference tail vee OD30 axis 70.2 deg offset 19.2,miter 8.77 deg off square,"[[-1210.0, 88.0, 713.0], [-984.0, 91.0, 672.0]]",1,0.10911
+030 tail spine,Cage,6061,tube,30.0,2.0,139.632,,,miter 8.77 deg off square,cope reference root OD76 axis 81.8 deg offset 0.0,"[[-984.0, 91.0, 672.0], [-860.0, 111.0, 611.0]]",1,0.06633
+031 tail upper tie,Cage,6061,tube,30.0,2.0,258.683,,,"cope reference lower longeron OD48 axis 69.4 deg offset 0.0, keel cross tie OD30 axis 78.4 deg offset 0.0","cope reference continuous rollover bow OD42 axis 4.6 deg offset 0.0, aft knuckle OD30 axis 79.5 deg offset 0.0","[[-1162.0, -54.0, 549.0], [-960.0, -106.0, 702.0]]",1,0.12288
+032 tail upper tie,Cage,6061,tube,30.0,2.0,258.683,,,"cope reference lower longeron OD48 axis 69.4 deg offset 0.0, keel cross tie OD30 axis 78.4 deg offset 0.0","cope reference continuous rollover bow OD42 axis 4.6 deg offset 0.0, aft knuckle OD30 axis 79.5 deg offset 0.0","[[-1162.0, 54.0, 549.0], [-960.0, 106.0, 702.0]]",1,0.12288
+033 tail vee,Cage,6061,tube,30.0,2.0,184.402,,,cope reference tail spine OD30 axis 70.2 deg offset 15.3,"cope reference keel cross tie OD30 axis 68.4 deg offset 0.0, lower longeron OD48 axis 52.6 deg offset 20.0","[[-1196.0, -102.0, 717.0], [-1162.0, -34.0, 549.0]]",1,0.08759
+034 tail vee,Cage,6061,tube,30.0,2.0,184.402,,,cope reference tail spine OD30 axis 70.2 deg offset 15.3,"cope reference keel cross tie OD30 axis 68.4 deg offset 0.0, lower longeron OD48 axis 52.6 deg offset 20.0","[[-1196.0, 102.0, 717.0], [-1162.0, 34.0, 549.0]]",1,0.08759
+035 toe tie,Cage,6061,tube,30.0,2.0,366.99,,,"cope reference lower longeron OD48 axis 51.8 deg offset 0.0, lower longeron OD48 axis 53.9 deg offset 0.0","cope reference continuous rollover bow OD42 axis 76.9 deg offset 0.0, nose edge OD30 axis 80.3 deg offset 0.0","[[877.0, -105.0, 127.0], [1040.0, -82.0, 455.0]]",1,0.17432
+036 toe tie,Cage,6061,tube,30.0,2.0,366.99,,,"cope reference lower longeron OD48 axis 51.8 deg offset 0.0, lower longeron OD48 axis 53.9 deg offset 0.0","cope reference continuous rollover bow OD42 axis 76.9 deg offset 0.0, nose edge OD30 axis 80.3 deg offset 0.0","[[877.0, 105.0, 127.0], [1040.0, 82.0, 455.0]]",1,0.17432
+037 windscreen post,Cage,6061,tube,30.0,2.0,324.711,,,cope reference shoulder rail OD42 axis 79.4 deg offset 13.9,"cope reference continuous rollover bow OD42 axis 64.1 deg offset 0.0, continuous rollover bow OD42 axis 71.7 deg offset 0.0","[[567.0, -124.0, 465.0], [635.0, -142.0, 782.0]]",1,0.15424
+038 windscreen post,Cage,6061,tube,30.0,2.0,324.711,,,cope reference shoulder rail OD42 axis 79.4 deg offset 13.9,"cope reference continuous rollover bow OD42 axis 64.1 deg offset 0.0, continuous rollover bow OD42 axis 71.7 deg offset 0.0","[[567.0, 124.0, 465.0], [635.0, 142.0, 782.0]]",1,0.15424
+039 lower longeron,Cage,6061,tube,48,2.5,313.332,,,"cope reference keel cross tie OD30 axis 83.8 deg offset 0.0, tail lower tie OD30 axis 44.4 deg offset 0.0",miter 4.57 deg off square,"[[-1162.0, -54.0, 549.0], [-901.0, -88.0, 379.0]]",1,0.30232
+040 lower longeron,Cage,6061,tube,48,2.5,445.572,,,miter 4.57 deg off square,miter 8.78 deg off square,"[[-901.0, -88.0, 379.0], [-555.0, -201.0, 122.0]]",1,0.42991
+041 lower longeron,Cage,6061,tube,48,2.5,231.597,,,miter 8.78 deg off square,miter 9.69 deg off square,"[[-555.0, -201.0, 122.0], [-340.0, -245.0, 48.0]]",1,0.22346
+042 lower longeron,Cage,6061,tube,48,2.5,280.414,,,miter 9.69 deg off square,miter 2.57 deg off square,"[[-340.0, -245.0, 48.0], [-60.0, -259.0, 42.0]]",1,0.27056
+043 lower longeron,Cage,6061,tube,48,2.5,429.27,,,miter 2.57 deg off square,miter 7.59 deg off square,"[[-60.0, -259.0, 42.0], [369.0, -245.0, 48.0]]",1,0.41419
+044 lower longeron,Cage,6061,tube,48,2.5,282.655,,,miter 7.59 deg off square,miter 1.08 deg off square,"[[369.0, -245.0, 48.0], [639.0, -170.0, 85.0]]",1,0.27272
+045 lower longeron,Cage,6061,tube,48,2.5,250.266,,,miter 1.08 deg off square,miter 3.50 deg off square,"[[639.0, -170.0, 85.0], [877.0, -105.0, 127.0]]",1,0.24147
+046 lower longeron,Cage,6061,tube,48,2.5,265.145,,,miter 3.50 deg off square,"cope reference keel cross tie OD30 axis 81.8 deg offset 0.0, nose return OD30 axis 46.4 deg offset 0.0","[[877.0, -105.0, 127.0], [1134.0, -67.0, 180.0]]",1,0.25583
+047 lower longeron,Cage,6061,tube,48,2.5,313.332,,,"cope reference keel cross tie OD30 axis 83.8 deg offset 0.0, tail lower tie OD30 axis 44.4 deg offset 0.0",miter 4.57 deg off square,"[[-1162.0, 54.0, 549.0], [-901.0, 88.0, 379.0]]",1,0.30232
+048 lower longeron,Cage,6061,tube,48,2.5,445.572,,,miter 4.57 deg off square,miter 8.78 deg off square,"[[-901.0, 88.0, 379.0], [-555.0, 201.0, 122.0]]",1,0.42991
+049 lower longeron,Cage,6061,tube,48,2.5,231.597,,,miter 8.78 deg off square,miter 9.69 deg off square,"[[-555.0, 201.0, 122.0], [-340.0, 245.0, 48.0]]",1,0.22346
+050 lower longeron,Cage,6061,tube,48,2.5,280.414,,,miter 9.69 deg off square,miter 2.57 deg off square,"[[-340.0, 245.0, 48.0], [-60.0, 259.0, 42.0]]",1,0.27056
+051 lower longeron,Cage,6061,tube,48,2.5,429.27,,,miter 2.57 deg off square,miter 7.59 deg off square,"[[-60.0, 259.0, 42.0], [369.0, 245.0, 48.0]]",1,0.41419
+052 lower longeron,Cage,6061,tube,48,2.5,282.655,,,miter 7.59 deg off square,miter 1.08 deg off square,"[[369.0, 245.0, 48.0], [639.0, 170.0, 85.0]]",1,0.27272
+053 lower longeron,Cage,6061,tube,48,2.5,250.266,,,miter 1.08 deg off square,miter 3.50 deg off square,"[[639.0, 170.0, 85.0], [877.0, 105.0, 127.0]]",1,0.24147
+054 lower longeron,Cage,6061,tube,48,2.5,265.145,,,miter 3.50 deg off square,"cope reference keel cross tie OD30 axis 81.8 deg offset 0.0, nose return OD30 axis 46.4 deg offset 0.0","[[877.0, 105.0, 127.0], [1134.0, 67.0, 180.0]]",1,0.25583
+055 shoulder rail,Cage,6061,tube,42.0,2.0,385.353,,,"cope reference aft knuckle OD30 axis 47.1 deg offset 31.6, tail lower tie OD30 axis 10.4 deg offset 33.0",miter 5.83 deg off square,"[[-860.0, -78.0, 625.0], [-490.0, -184.0, 644.0]]",1,0.26149
+056 shoulder rail,Cage,6061,tube,42.0,2.0,273.88,,,miter 5.83 deg off square,miter 8.84 deg off square,"[[-490.0, -184.0, 644.0], [-235.0, -276.0, 605.0]]",1,0.18585
+057 shoulder rail,Cage,6061,tube,42.0,2.0,360.69,,,miter 8.84 deg off square,miter 11.87 deg off square,"[[-235.0, -276.0, 605.0], [123.0, -289.0, 563.0]]",1,0.24476
+058 shoulder rail,Cage,6061,tube,42.0,2.0,290.274,,,miter 11.87 deg off square,miter 7.28 deg off square,"[[123.0, -289.0, 563.0], [390.0, -182.0, 524.0]]",1,0.19698
+059 shoulder rail,Cage,6061,tube,42.0,2.0,263.327,,,miter 7.28 deg off square,miter 5.17 deg off square,"[[390.0, -182.0, 524.0], [625.0, -112.0, 428.0]]",1,0.17869
+060 shoulder rail,Cage,6061,tube,42.0,2.0,245.915,,,miter 5.17 deg off square,cope reference root OD76 axis 82.5 deg offset 0.0,"[[625.0, -112.0, 428.0], [860.0, -80.0, 363.0]]",1,0.16687
+061 shoulder rail,Cage,6061,tube,42.0,2.0,385.353,,,"cope reference aft knuckle OD30 axis 47.1 deg offset 31.6, tail lower tie OD30 axis 10.4 deg offset 33.0",miter 5.83 deg off square,"[[-860.0, 78.0, 625.0], [-490.0, 184.0, 644.0]]",1,0.26149
+062 shoulder rail,Cage,6061,tube,42.0,2.0,273.88,,,miter 5.83 deg off square,miter 8.84 deg off square,"[[-490.0, 184.0, 644.0], [-235.0, 276.0, 605.0]]",1,0.18585
+063 shoulder rail,Cage,6061,tube,42.0,2.0,360.69,,,miter 8.84 deg off square,miter 11.87 deg off square,"[[-235.0, 276.0, 605.0], [123.0, 289.0, 563.0]]",1,0.24476
+064 shoulder rail,Cage,6061,tube,42.0,2.0,290.274,,,miter 11.87 deg off square,miter 7.28 deg off square,"[[123.0, 289.0, 563.0], [390.0, 182.0, 524.0]]",1,0.19698
+065 shoulder rail,Cage,6061,tube,42.0,2.0,263.327,,,miter 7.28 deg off square,miter 5.17 deg off square,"[[390.0, 182.0, 524.0], [625.0, 112.0, 428.0]]",1,0.17869
+066 shoulder rail,Cage,6061,tube,42.0,2.0,245.915,,,miter 5.17 deg off square,cope reference root OD76 axis 82.5 deg offset 0.0,"[[625.0, 112.0, 428.0], [860.0, 80.0, 363.0]]",1,0.16687
+067 continuous rollover bow,Cage,6061,tube,42.0,2.5,284.767,,,"cope reference aft knuckle OD30 axis 77.8 deg offset 0.0, tail upper tie OD30 axis 4.6 deg offset 0.0",miter 2.51 deg off square,"[[-960.0, -106.0, 702.0], [-730.0, -142.0, 866.0]]",1,0.23853
+068 continuous rollover bow,Cage,6061,tube,42.0,2.5,251.571,,,miter 2.51 deg off square,miter 4.69 deg off square,"[[-730.0, -142.0, 866.0], [-520.0, -154.0, 1004.0]]",1,0.21072
+069 continuous rollover bow,Cage,6061,tube,42.0,2.5,102.976,,,miter 4.69 deg off square,miter 5.58 deg off square,"[[-520.0, -154.0, 1004.0], [-426.0, -156.0, 1046.0]]",1,0.08626
+070 continuous rollover bow,Cage,6061,tube,42.0,2.5,165.2,,,miter 5.58 deg off square,miter 7.39 deg off square,"[[-426.0, -156.0, 1046.0], [-265.0, -157.0, 1083.0]]",1,0.13838
+071 continuous rollover bow,Cage,6061,tube,42.0,2.5,155.084,,,miter 7.39 deg off square,miter 4.74 deg off square,"[[-265.0, -157.0, 1083.0], [-110.0, -158.0, 1078.0]]",1,0.1299
+072 continuous rollover bow,Cage,6061,tube,42.0,2.5,249.854,,,miter 4.74 deg off square,miter 4.82 deg off square,"[[-110.0, -158.0, 1078.0], [135.0, -157.0, 1029.0]]",1,0.20928
+073 continuous rollover bow,Cage,6061,tube,42.0,2.5,240.909,,,miter 4.82 deg off square,miter 4.74 deg off square,"[[135.0, -157.0, 1029.0], [360.0, -153.0, 943.0]]",1,0.20179
+074 continuous rollover bow,Cage,6061,tube,42.0,2.5,318.853,,,miter 4.74 deg off square,miter 4.27 deg off square,"[[360.0, -153.0, 943.0], [635.0, -142.0, 782.0]]",1,0.26708
+075 continuous rollover bow,Cage,6061,tube,42.0,2.5,275.174,,,miter 4.27 deg off square,miter 1.22 deg off square,"[[635.0, -142.0, 782.0], [851.0, -113.0, 614.0]]",1,0.23049
+076 continuous rollover bow,Cage,6061,tube,42.0,2.5,248.924,,,miter 1.22 deg off square,"cope reference nose edge OD30 axis 3.6 deg offset 0.0, toe tie OD30 axis 76.9 deg offset 0.0","[[851.0, -113.0, 614.0], [1040.0, -82.0, 455.0]]",1,0.20851
+077 continuous rollover bow,Cage,6061,tube,42.0,2.5,284.767,,,"cope reference aft knuckle OD30 axis 77.8 deg offset 0.0, tail upper tie OD30 axis 4.6 deg offset 0.0",miter 2.51 deg off square,"[[-960.0, 106.0, 702.0], [-730.0, 142.0, 866.0]]",1,0.23853
+078 continuous rollover bow,Cage,6061,tube,42.0,2.5,251.571,,,miter 2.51 deg off square,miter 4.69 deg off square,"[[-730.0, 142.0, 866.0], [-520.0, 154.0, 1004.0]]",1,0.21072
+079 continuous rollover bow,Cage,6061,tube,42.0,2.5,102.976,,,miter 4.69 deg off square,miter 5.58 deg off square,"[[-520.0, 154.0, 1004.0], [-426.0, 156.0, 1046.0]]",1,0.08626
+080 continuous rollover bow,Cage,6061,tube,42.0,2.5,165.2,,,miter 5.58 deg off square,miter 7.39 deg off square,"[[-426.0, 156.0, 1046.0], [-265.0, 157.0, 1083.0]]",1,0.13838
+081 continuous rollover bow,Cage,6061,tube,42.0,2.5,155.084,,,miter 7.39 deg off square,miter 4.74 deg off square,"[[-265.0, 157.0, 1083.0], [-110.0, 158.0, 1078.0]]",1,0.1299
+082 continuous rollover bow,Cage,6061,tube,42.0,2.5,249.854,,,miter 4.74 deg off square,miter 4.82 deg off square,"[[-110.0, 158.0, 1078.0], [135.0, 157.0, 1029.0]]",1,0.20928
+083 continuous rollover bow,Cage,6061,tube,42.0,2.5,240.909,,,miter 4.82 deg off square,miter 4.74 deg off square,"[[135.0, 157.0, 1029.0], [360.0, 153.0, 943.0]]",1,0.20179
+084 continuous rollover bow,Cage,6061,tube,42.0,2.5,318.853,,,miter 4.74 deg off square,miter 4.27 deg off square,"[[360.0, 153.0, 943.0], [635.0, 142.0, 782.0]]",1,0.26708
+085 continuous rollover bow,Cage,6061,tube,42.0,2.5,275.174,,,miter 4.27 deg off square,miter 1.22 deg off square,"[[635.0, 142.0, 782.0], [851.0, 113.0, 614.0]]",1,0.23049
+086 continuous rollover bow,Cage,6061,tube,42.0,2.5,248.924,,,miter 1.22 deg off square,"cope reference nose edge OD30 axis 3.6 deg offset 0.0, toe tie OD30 axis 76.9 deg offset 0.0","[[851.0, 113.0, 614.0], [1040.0, 82.0, 455.0]]",1,0.20851
+087 roll hoop crown,Cage,6061,tube,42.0,2.5,158.493,,,"cope reference continuous rollover bow OD42 axis 87.0 deg offset 0.0, continuous rollover bow OD42 axis 88.1 deg offset 0.0",miter 10.18 deg off square,"[[-426.0, -156.0, 1046.0], [-426.0, 0.0, 1074.0]]",1,0.13276
+088 roll hoop crown,Cage,6061,tube,42.0,2.5,158.493,,,miter 10.18 deg off square,"cope reference continuous rollover bow OD42 axis 87.0 deg offset 0.0, continuous rollover bow OD42 axis 88.1 deg offset 0.0","[[-426.0, 0.0, 1074.0], [-426.0, 156.0, 1046.0]]",1,0.13276
+089 roll post,Cage,6061,tube,42.0,2.5,934.046,,,"cope reference lower longeron OD48 axis 61.6 deg offset 0.0, lower longeron OD48 axis 78.6 deg offset 0.0","cope reference continuous rollover bow OD42 axis 58.1 deg offset 0.0, continuous rollover bow OD42 axis 69.2 deg offset 0.0","[[-555.0, -201.0, 122.0], [-426.0, -156.0, 1046.0]]",1,0.78238
+090 roll post,Cage,6061,tube,42.0,2.5,934.046,,,"cope reference lower longeron OD48 axis 61.6 deg offset 0.0, lower longeron OD48 axis 78.6 deg offset 0.0","cope reference continuous rollover bow OD42 axis 58.1 deg offset 0.0, continuous rollover bow OD42 axis 69.2 deg offset 0.0","[[-555.0, 201.0, 122.0], [-426.0, 156.0, 1046.0]]",1,0.78238
+091 crush sleeve,Root,6061,tube,14,2,76,,,square,square,-860 -276 611,1,0.01547
+093 crush sleeve,Root,6061,tube,14,2,76,,,square,square,-860 -332 611,1,0.01547
+095 hinge cheek,Root,6061,plate,,,,8,204x54 2x10 2x20,machine,deburr,,1,0.22098
+096 hinge cheek,Root,6061,plate,,,,8,204x54 2x10 2x20,machine,deburr,,1,0.22098
+097 pivot,Pins,17-4 H1025,pin,20,,98,,,retain,retain,-860 -396 611,1,0.24014
+098 lock,Pins,17-4 H1025,pin,20,,98,,,retain,retain,-860 -436 611,1,0.24014
+099 rotating clevis,Spar,6061,billet,,,,,48x86x75,window 74x61,2x20,,1,0.22716
+100 boom,Spar,6061,tube,76,2.5,450.0,,,"square, eye transition open","cope OD80 axis 90 deg, axis incl 40","((-860, -460, 611), (-860, -910, 611))",1,0.65576
+101 coax post,Mount,6061,tube,80,3,130.0,,,square,square,"((-860, -910, 546), (-860, -910, 676))",1,0.25472
+102 motor register provision,Mount,6061,plate,,,,6,OD138 ID52 6x6.5 PCD104 verify,machine,deburr,,1,0.20468
+115 motor register provision,Mount,6061,plate,,,,6,OD138 ID52 6x6.5 PCD104 verify,machine,deburr,,1,0.20468
+128 cross tube,Root,6061,tube,76,2.5,708,,,square,square,-860 +/-354 611,1,1.09515
+129 crush sleeve,Root,6061,tube,14,2,76,,,square,square,-860 276 611,1,0.01547
+131 crush sleeve,Root,6061,tube,14,2,76,,,square,square,-860 332 611,1,0.01547
+133 hinge cheek,Root,6061,plate,,,,8,204x54 2x10 2x20,machine,deburr,,1,0.22098
+134 hinge cheek,Root,6061,plate,,,,8,204x54 2x10 2x20,machine,deburr,,1,0.22098
+135 pivot,Pins,17-4 H1025,pin,20,,98,,,retain,retain,-860 396 611,1,0.24014
+136 lock,Pins,17-4 H1025,pin,20,,98,,,retain,retain,-860 436 611,1,0.24014
+137 rotating clevis,Spar,6061,billet,,,,,48x86x75,window 74x61,2x20,,1,0.22716
+138 boom,Spar,6061,tube,76,2.5,450.0,,,"square, eye transition open","cope OD80 axis 90 deg, axis incl 40","((-860, 460, 611), (-860, 910, 611))",1,0.6559
+139 coax post,Mount,6061,tube,80,3,130.0,,,square,square,"((-860, 910, 546), (-860, 910, 676))",1,0.25472
+140 motor register provision,Mount,6061,plate,,,,6,OD138 ID52 6x6.5 PCD104 verify,machine,deburr,,1,0.20468
+153 motor register provision,Mount,6061,plate,,,,6,OD138 ID52 6x6.5 PCD104 verify,machine,deburr,,1,0.20468
+166 crush sleeve,Root,6061,tube,14,2,76,,,square,square,860 -276 363,1,0.01547
+168 crush sleeve,Root,6061,tube,14,2,76,,,square,square,860 -332 363,1,0.01547
+170 hinge cheek,Root,6061,plate,,,,8,204x54 2x10 2x20,machine,deburr,,1,0.22098
+171 hinge cheek,Root,6061,plate,,,,8,204x54 2x10 2x20,machine,deburr,,1,0.22098
+172 pivot,Pins,17-4 H1025,pin,20,,98,,,retain,retain,860 -396 363,1,0.24014
+173 lock,Pins,17-4 H1025,pin,20,,98,,,retain,retain,860 -436 363,1,0.24014
+174 rotating clevis,Spar,6061,billet,,,,,48x86x75,window 74x61,2x20,,1,0.22716
+175 boom,Spar,6061,tube,76,2.5,450.0,,,"square, eye transition open","cope OD80 axis 90 deg, axis incl 40","((860, -460, 363), (860, -910, 363))",1,0.65576
+176 coax post,Mount,6061,tube,80,3,130.0,,,square,square,"((860, -910, 298), (860, -910, 428))",1,0.25472
+177 motor register provision,Mount,6061,plate,,,,6,OD138 ID52 6x6.5 PCD104 verify,machine,deburr,,1,0.20468
+190 motor register provision,Mount,6061,plate,,,,6,OD138 ID52 6x6.5 PCD104 verify,machine,deburr,,1,0.20468
+203 cross tube,Root,6061,tube,76,2.5,708,,,square,square,860 +/-354 363,1,1.09515
+204 crush sleeve,Root,6061,tube,14,2,76,,,square,square,860 276 363,1,0.01547
+206 crush sleeve,Root,6061,tube,14,2,76,,,square,square,860 332 363,1,0.01547
+208 hinge cheek,Root,6061,plate,,,,8,204x54 2x10 2x20,machine,deburr,,1,0.22098
+209 hinge cheek,Root,6061,plate,,,,8,204x54 2x10 2x20,machine,deburr,,1,0.22098
+210 pivot,Pins,17-4 H1025,pin,20,,98,,,retain,retain,860 396 363,1,0.24014
+211 lock,Pins,17-4 H1025,pin,20,,98,,,retain,retain,860 436 363,1,0.24014
+212 rotating clevis,Spar,6061,billet,,,,,48x86x75,window 74x61,2x20,,1,0.22716
+213 boom,Spar,6061,tube,76,2.5,450.0,,,"square, eye transition open","cope OD80 axis 90 deg, axis incl 40","((860, 460, 363), (860, 910, 363))",1,0.6559
+214 coax post,Mount,6061,tube,80,3,130.0,,,square,square,"((860, 910, 298), (860, 910, 428))",1,0.25472
+215 motor register provision,Mount,6061,plate,,,,6,OD138 ID52 6x6.5 PCD104 verify,machine,deburr,,1,0.20468
+228 motor register provision,Mount,6061,plate,,,,6,OD138 ID52 6x6.5 PCD104 verify,machine,deburr,,1,0.20468
+242 bridle eye with web,Lugs,6061,plate,,,,12,28x46 R14 ID12 and R16 saddle,machine,deburr,,1,0.02299
+243 bridle eye with web,Lugs,6061,plate,,,,12,28x46 R14 ID12 and R16 saddle,machine,deburr,,1,0.02299
+244 cradle ear,Recovery,6061,plate,,,,8,36x77.5 cope OD48,machine,deburr,,1,0.055
+247 lap bracket,Seat,6061,plate,,,,26,29x29 trimmed to 24.5,machine,deburr,,1,0.05
+248 shoulder bracket,Seat,6061,plate,,,,20,24x26,machine,deburr,,1,0.034
+251 bridle eye with web,Lugs,6061,plate,,,,12,28x46 R14 ID12 and R16 saddle,machine,deburr,,1,0.02299
+252 bridle eye with web,Lugs,6061,plate,,,,12,28x46 R14 ID12 and R16 saddle,machine,deburr,,1,0.02299
+253 cradle ear,Recovery,6061,plate,,,,8,36x77.5 cope OD48,machine,deburr,,1,0.055
+256 lap bracket,Seat,6061,plate,,,,26,29x29 trimmed to 24.5,machine,deburr,,1,0.05
+257 shoulder bracket,Seat,6061,plate,,,,20,24x26,machine,deburr,,1,0.034

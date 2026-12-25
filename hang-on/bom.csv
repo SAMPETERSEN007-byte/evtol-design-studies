@@ -1,0 +1,47 @@
+basis,scope,item,qty,unit_USD,source_URL,unit_kg,extended_USD,mass_kg,price_basis
+concept estimate only,air,A16-24S KV35 arm drive with FOC ESC and EFZ6324 pair of blades (3 CW and 3 CCW stations),6,630,https://www.iswfa.com/guides/heavy-lift-propulsion-sizing/heavy-lift-flight-test-evidence/,6.03,3780.0,36.18,"supplier guide, verify prop inclusion and direction"
+concept estimate only,air,60 mm OD carbon boom stock cut to length,6,65.7099,,0.8542287,394.2594,5.1253722,"custom allowance, no listing"
+concept estimate only,air,Fixed arm root sleeves clamps and drive hardware,6,90,,0.3869583,540.0,2.3217498,"custom allowance, no listing"
+concept estimate only,air,Hub load plates and doublers,1,230,,4.1,230.0,4.1,"custom allowance, no listing"
+concept estimate only,air,Pack cradle shroud service doors and fasteners,1,120,,1.9,120.0,1.9,"custom allowance, no listing"
+concept estimate only,air,Rigid overhead reach screen and rolled edge,1,125,,1,125.0,1.0,"custom allowance, no listing"
+concept estimate only,air,EVE INR21700 50PL,392,2.41,https://www.made-in-china.com/video-channel/amp/evebatteryglobal_XTJrkqnEuSpz_Eve-21700-3-6V-5000mAh-Lithium-Battery-for-Electric-Scooter-Electric-Bike-Lithium-Ion-Battery-Lithium-Battery-Cell.html,0.072,944.72,28.224,"FOB listed tier 100-1999, lot and freight unverified"
+concept estimate only,air,Cell supports insulation links and fusing,392,0.6,,0.006,235.2,2.352,"custom allowance, no listing"
+concept estimate only,air,Isolated 14S sense balance and temperature boards,2,80,,0.3,160.0,0.6,"custom allowance, no listing"
+concept estimate only,air,Half-pack shells thermal partitions vents and connectors,2,45,,1.06416,90.0,2.12832,"custom allowance, no listing"
+concept estimate only,air,HV copper distribution shunts isolated sensing branch protection,1,310,,2.1,310.0,2.1,"custom allowance, no listing"
+concept estimate only,air,Main switching protection service isolation precharge disconnects and charge inhibit,1,300,,1.6,300.0,1.6,"custom allowance, no listing"
+concept estimate only,air,HV strain relief shielded loom EMI and transient protection,1,120,,0.72,120.0,0.72,"custom allowance, no listing"
+concept estimate only,air,Pixhawk 6C Mini Model A revision without power module,2,179,https://holybro.com/products/pixhawk-6c-mini,0.055,358.0,0.11,"listing anchor, stock and suitability unconfirmed"
+concept estimate only,air,H-RTK NEO-F9P rover GPS1 10-pin RM3100 integrated antenna,2,189,https://holybro.com/products/h-rtk-neo-f9p-rover-rm3100-compass,0.095,378.0,0.19,"listing anchor, stock and suitability unconfirmed"
+concept estimate only,air,TF02-Pro rangefinder downward,1,87.9,https://www.dfrobot.com/product-1599.html,0.055,87.9,0.055,"listing anchor, stock and suitability unconfirmed"
+concept estimate only,air,Pi 4B 2GB companion,1,67.5,https://www.canakit.com/raspberry-pi-4-2gb.html?cid=usd&src=raspberrypi,0.055,67.5,0.055,"listing anchor, stock and suitability unconfirmed"
+concept estimate only,air,Pi Camera Module 3 Wide landing vision,1,38.5,https://www.pishop.us/product-category/raspberry-pi/raspberry-pi-cameras/camera-modules/?page=1&sort=priceasc,0.02,38.5,0.02,"listing anchor, stock and suitability unconfirmed"
+concept estimate only,air,SIM7600G-H LTE USB dongle,1,87.99,https://www.waveshare.com/sim7600g-h-4g-dongle.htm,0.075,87.99,0.075,"listing anchor, stock and suitability unconfirmed"
+concept estimate only,air,Holybro SiK 1W 915 MHz pair including ground unit,1,175,https://holybro.com/products/sik-telemetry-radio-1w?variant=45094904856765,0.085,175.0,0.085,"pair price booked here, air mass only"
+concept estimate only,air,TEN 20-7211WIR isolated 5 V supplies,3,91.33,https://www.digikey.com/en/products/detail/traco-power/TEN-20-7211WIR/9383114,0.05,273.99,0.15,"listing anchor, stock and suitability unconfirmed"
+concept estimate only,air,Independent LV ride-through packs chargers and reverse isolation,2,45,,0.2,90.0,0.4,"custom allowance, no listing"
+concept estimate only,air,Watchdogs actuator selector PWM isolation and safety I/O PCB,1,165,,0.27,165.0,0.27,"custom allowance, no listing"
+concept estimate only,air,Antenna masts coax camera mount cooling case microSD CAN and signal harness,1,145,,0.95,145.0,0.95,"custom allowance, no listing"
+concept estimate only,air,Status indicators audible warning and vibration mounts,1,55,,0.64,55.0,0.64,"custom allowance, no listing"
+concept estimate only,ground,H-RTK F9P base with antenna,1,259,https://holybro.com/products/h-rtk-f9p-base,1.1,259.0,1.1,"listing anchor, stock and suitability unconfirmed"
+concept estimate only,ground,SiK ground end of purchased pair,1,0,https://holybro.com/products/sik-telemetry-radio-1w?variant=45094904856765,0.085,0.0,0.085,included
+concept estimate only,ground,Base mast radio antenna mounts and USB cabling,1,75,,3,75.0,3.0,"custom allowance, no listing"
+concept estimate only,ground,Pi 4B 2GB fixed pad observer,2,67.5,https://www.canakit.com/raspberry-pi-4-2gb.html?cid=usd&src=raspberrypi,0.055,135.0,0.11,"listing anchor, stock and suitability unconfirmed"
+concept estimate only,ground,Pi Camera Module 3 Wide fixed oblique view,2,38.5,https://www.pishop.us/product-category/raspberry-pi/raspberry-pi-cameras/camera-modules/?page=1&sort=priceasc,0.02,77.0,0.04,"listing anchor, stock and suitability unconfirmed"
+concept estimate only,ground,Pad controller housing microSD mast supply gate loop beacon manual clear and wired network drops,2,150,,7,300.0,14.0,"custom allowance, no listing"
+concept estimate only,ground,Home and pickup markers AprilTag boards perimeter paint and access barriers on existing slabs,2,175,,16,350.0,32.0,"custom allowance, no listing"
+concept estimate only,ground,JY-5881500 58.8 V 15 A charger for isolated 14S half-pack,2,189.99,https://www.brokeir.com/14S-58-8V-Lithium-Battery-Charger-c275511/,1.65,379.98,3.3,"listing anchor, enclosure mass estimated, compatibility unconfirmed"
+concept estimate only,ground,Supervised charge fixture temperature cutoff touch-safe keyed coupler and isolator,1,125,,3,125.0,3.0,"custom allowance, no listing"
+concept estimate only,ground,Existing laptop phone mains data backhaul and pads,1,0,,0,0.0,0.0,"reused infrastructure, no purchase assumed"
+concept estimate only,ground,ArduCopter QGC plus bespoke request and safety logic,1,0,https://qgroundcontrol.com/,0,0.0,0.0,"license allowance only, no engineering included"
+concept estimate only,air,Shortened 40 x 1.35 struts,4,34.22985526,,0.59123532,136.91942105,2.36494127,stock scaled by length
+concept estimate only,air,Gear end fittings shoes and collars,4,45.0,,1.03973146,180.0,4.15892584,R6 CAD masses retained
+concept estimate only,air,Fixed CFRP seat stem,1,105.0,,1.24487494,105.0,1.24487494,60 x 2 tube including head engagement
+concept estimate only,air,Upper socket antirotation spreader and secondary attachment,1,96.0,,0.73,96.0,0.73,assembly allowance
+concept estimate only,air,Seat bridge crossbar and corner joints,1,72.0,,0.65,72.0,0.65,assembly allowance
+concept estimate only,air,Contoured transverse pad cover and substrate,1,44.0,,0.42,44.0,0.42,assembly allowance
+concept estimate only,air,Paired foot rests and folding hinges,2,25.0,,0.24,50.0,0.48,per side
+concept estimate only,air,Stem grip faces,1,14.0,,0.1,14.0,0.1,one pair
+concept estimate only,air,Seat occupancy sensing ready and abort,1,48.0,,0.2,48.0,0.2,no retention credit
+concept estimate only,freight,Packing and freight at 8 percent,1,937.436706,,0,937.436706,0,"allowance, no duties, tax or labor"

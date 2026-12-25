@@ -1,0 +1,49 @@
+part,name,stock,cut length mm,qty,end A cut,end B cut,holes (pos from A : dia : axis),mass each kg
+SZ-110,Lower rear longeron L1,T40x1.5,354,2,square,square,15:6.2:Y; 50:6.2:Y; 304:6.2:Y; 339:6.2:Y,0.173
+SZ-111,Floor longeron L2,T40x1.5,716,2,square,square,15:6.2:Y; 50:6.2:Y; 666:6.2:Y; 701:6.2:Y,0.351
+SZ-112,Lower front longeron L3,T40x1.5,334,2,square,square,15:6.2:Y; 50:6.2:Y; 284:6.2:Y; 319:6.2:Y,0.164
+SZ-113,Rear riser L4,T40x1.5,173.7,2,square,square,15:6.2:Y; 50:6.2:Y; 123.7:6.2:Y; 158.7:6.2:Y,0.085
+SZ-114,Upper rear longeron L5,T40x1.5,522.5,2,square,square,15:6.2:Y; 50:6.2:Y; 472.5:6.2:Y; 507.5:6.2:Y,0.256
+SZ-115,Upper front longeron L6,T40x1.5,620.3,2,square,square,15:6.2:Y; 50:6.2:Y; 570.3:6.2:Y; 605.3:6.2:Y,0.304
+SZ-116,Front riser L7,T40x1.5,164.1,2,square,square,15:6.2:Y; 50:6.2:Y; 114.1:6.2:Y; 149.1:6.2:Y,0.080
+SZ-117,Rear post L8,T40x1.5,278.3,2,square,square,15:6.2:Y; 50:6.2:Y; 228.3:6.2:Y; 263.3:6.2:Y,0.136
+SZ-118,Front post L9,T40x1.5,378.2,2,square,square,15:6.2:Y; 50:6.2:Y; 328.2:6.2:Y; 363.2:6.2:Y,0.185
+SZ-119,Rear roof bow W1,T28x1.5,593.2,2,square,square,15:6.2:Y; 50:6.2:Y; 543.2:6.2:Y; 578.2:6.2:Y,0.200
+SZ-120,Roof bow W2,T28x1.5,546.7,2,square,square,15:6.2:Y; 50:6.2:Y; 496.7:6.2:Y; 531.7:6.2:Y,0.184
+SZ-121,Front roof bow W3,T40x1.5,709.2,2,square,square,15:6.2:Y; 50:6.2:Y; 659.2:6.2:Y; 694.2:6.2:Y,0.347
+SZ-122,Rear gear diagonal D1,T28x1.5,372.6,2,square,square,15:6.2:Y; 50:6.2:Y; 322.6:6.2:Y; 357.6:6.2:Y,0.126
+SZ-123,Front gear diagonal D2,T28x1.5,379.6,2,square,square,15:6.2:Y; 50:6.2:Y; 329.6:6.2:Y; 364.6:6.2:Y,0.128
+SZ-124,Rear gear leg G1,T40x1.5,236.6,1,square,square,15:6.2:Y; 50:6.2:Y; 186.6:6.2:Y; 221.6:6.2:Y,0.116
+SZ-124-T,Rear gear leg G1 with strut tab holes,T40x1.5,236.6,1,square,square,15:6.2:Y; 50:6.2:Y; 95.8:6.2:Z; 130.8:6.2:Z; 186.6:6.2:Y; 221.6:6.2:Y,0.116
+SZ-125,Front gear leg G2,T40x1.5,227.6,1,square,square,15:6.2:Y; 50:6.2:Y; 177.6:6.2:Y; 212.6:6.2:Y,0.111
+SZ-125-T,Front gear leg G2 with strut tab holes,T40x1.5,227.6,1,square,square,15:6.2:Y; 50:6.2:Y; 95.8:6.2:Z; 130.8:6.2:Z; 177.6:6.2:Y; 212.6:6.2:Y,0.111
+SZ-126,Rear gear brace G3,T28x1.5,561.5,2,square,square,15:6.2:Y; 50:6.2:Y; 511.5:6.2:Y; 546.5:6.2:Y,0.189
+SZ-127,Front gear brace G4,T40x1.5,543.5,2,square,square,15:6.2:Y; 50:6.2:Y; 493.5:6.2:Y; 528.5:6.2:Y,0.266
+SZ-128,Skid runner R1,T40x2,980,2,square,square,20:6.2:Y; 70:6.2:Y; 115:8.2:Z; 865:8.2:Z; 910:6.2:Y; 960:6.2:Y,0.632
+SZ-129,Gear cross tube XK/XL,T40x2,680,2,square,square,40:8.2:Z; 562.5:6.2:Y; 597.5:6.2:Y; 640:8.2:Z,0.438
+SZ-130,Floor tie rear TB,T40x1.5,542,1,square,square,17:6.2:Y; 525:6.2:Y,0.266
+SZ-131,Floor tie front TC,T40x1.5,542,1,square,square,17:6.2:Y; 525:6.2:Y,0.266
+SZ-132,Upper tie rear TE,T28x1.5,542,1,square,square,17:6.2:Y; 525:6.2:Y,0.183
+SZ-133,Roof tie rear TF,T28x1.5,554,1,square,square,17:6.2:Y; 537:6.2:Y,0.187
+SZ-134,Roof tie front TG,T28x1.5,542,1,square,square,17:6.2:Y; 525:6.2:Y,0.183
+SZ-135,Panel tie TH,T40x1.5,542,1,square,square,17:6.2:Y; 525:6.2:Y,0.266
+SZ-136,Rear carry CR,T60x5,840,1,square,square,169.5:16.2:Y; 670.5:16.2:Y,1.959
+SZ-137,Front carry stub US,T60x5,247,2,square,square,22:10.2:Y; 77.5:16.2:Y,0.576
+SZ-138,Front U post UP,T60x5,149,2,square,square,22:10.2:Y; 52:10.2:Y; 97:10.2:Y; 127:10.2:Y,0.348
+SZ-139,Front U bottom bar UB,T60x5,214,1,square,square,22:10.2:Y; 52:10.2:Y; 162:10.2:Y; 192:10.2:Y,0.499
+SZ-142,Carry pivot clip L50x50x5 x 80,L50x50x5,80,8,square,square,,0.103
+SZ-143,Tie clip L40x40x4 x 60,L40x40x4,60,24,square,square,,0.049
+SZ-144,Crush sleeve 10x2 x 25.0,tube 10x2,24.9,52,square,square,,0.003
+SZ-145,Crush sleeve 10x2 x 36.0,tube 10x2,35.9,12,square,square,,0.005
+SZ-146,Crush sleeve 10x2 x 37.0,tube 10x2,36.9,120,square,square,,0.005
+SZ-147,Filler 30x6 flat bar x 65,flat 30x6,65,32,square,square,,0.032
+SZ-148,Plate spacer 10x2 x 28,tube 10x2,28,8,square,square,,0.004
+SZ-149,Plate spacer 10x2 x 40,tube 10x2,40,42,square,square,,0.005
+SZ-150,Plate spacer 12x2 x 40,tube 12x2,40,16,square,square,,0.007
+SZ-151,Pivot sleeve 16x3 x 60.2,tube 16x3,60.2,2,square,square,,0.058
+SZ-152,Pivot sleeve 16x3 x 72.2,tube 16x3,72.2,2,square,square,,0.069
+SZ-160,Dash edge angle PDV,L40x40x4,304.8,2,square,square,16.4:8.2; 46.4:8.2; 98.4:4.9; 123:4.9; 147.5:4.9; 172.1:4.9; 196.7:4.9; 221.2:4.9; 245.8:4.9; 270.4:4.9; 288.4:8.2,0.242
+SZ-161,Gear lateral strut rod SK/SL,R16 round bar,452.5,2,square,square,,0.241
+SZ-164,Rod-end spacer 12x2 x 16,tube 12x2,16,8,square,square,,0.003
+SZ-165,"Crush sleeve 12x2 x 37.0 (M8, TH)",tube 12x2,36.9,2,square,square,,0.006
+SZ-166,"Crush sleeve 12x2 x 36.0 (M8, gear crossing)",tube 12x2,35.9,8,square,square,,0.006
