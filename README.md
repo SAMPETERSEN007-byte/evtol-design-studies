@@ -15,7 +15,7 @@ CAD and analysis: Claude + GPT (Codex). Brief, constraints, decisions: Sam Peter
 | ![](designs/06-j3-flat-octo/render.png) | J3 flat octo | 131–152 kg | Fails motor-out. Superseded | [J3_flat_octo.step](designs/06-j3-flat-octo/J3_flat_octo.step) |
 | ![](designs/07-w1-winged/render.png) | W1 winged lift + cruise | 237.5 kg | 15.5–15.9 mi. Wing pays only past ~38 mi | [W1_winged_lift_cruise.step](designs/07-w1-winged/W1_winged_lift_cruise.step) |
 | ![](designs/08-hangon-drone/render.png) | Hang-on drone taxi | 101.7 kg empty | 5 mi, self-flying, ~$12.7k | [HangOn_R8_drone_taxi.step](designs/08-hangon-drone/HangOn_R8_drone_taxi.step) |
-| ![](designs/09-oc1-open/render.png) | OC-1 open package | 124.8 kg empty | 12 min hover, 8 open checks | [OC-1_open_package.step](designs/09-oc1-open/OC-1_open_package.step) |
+| ![](designs/09-oc1-open/render.png) | OC-1 rev A open package | 133.3 kg empty (124.8 kg without parachute) | 12 min hover, 4.6 min if keeping a motor-out reserve. 8 open checks | [OC-1_open_package.step](designs/09-oc1-open/OC-1_open_package.step) |
 | ![](designs/10-szero/render.png) | S-ZERO-based DIY | ~199 kg | Over ultralight limit. Superseded | [S-ZERO_based_DIY.step](designs/10-szero/S-ZERO_based_DIY.step) |
 | | **Open-frame DIY ultralight** | ~108.7 kg counted | ~5.8 min, ~$18.9k. In design | — |
 
