@@ -13,7 +13,7 @@ Two electric aircraft concepts and one detailed airframe study. All results calc
 | Hover power | 36.0 kW | 22.1 kW |
 | Hover time | 10.0 min | — |
 | Mission range | — | 10 mi at 40 mph (5 mi loaded, 5 mi empty) |
-| Flight time | 10.0 min | 19 min |
+| Mission duration | — | 19 min |
 | Hover thrust per motor | 40.4 of 50 kgf rated (81%) | — |
 | Aircraft parts | $26,753 | $10,017 |
 | Drawing sheets | 203 | 67 |
@@ -24,7 +24,7 @@ Basis: 95 kg occupant, nominal mass, new battery, still air, all motors working.
 
 | Requirement | Result | |
 |---|---|---|
-| OC-1 minimum static safety factor ≥ 1.50 | 1.57 | Meets |
+| OC-1 minimum static safety factor after heat treatment ≥ 1.50 | 1.57 | Meets |
 | OC-1 hover thrust per motor ≤ 50 kgf | 40.45 kgf | Meets |
 | Hang-on mission ≥ 10 mi | 10 mi + 1.11 mi headroom | Meets |
 | Hang-on one motor failed ≤ 95% of available thrust | 88.0% | Meets |
@@ -40,9 +40,9 @@ Basis: 95 kg occupant, nominal mass, new battery, still air, all motors working.
 | Frame tubes checked | 112 |
 | Minimum static safety factor, heat-treated 6061-T6 | 1.65 tube, 1.57 rotor guard |
 | Swept size | 6.03 × 6.03 m |
-| One motor failed | 62.9 kgf peak, against 50 kgf rated and 83.5 kgf short-duration |
+| One motor failed | Busiest survivor 62.9 kgf, rated 50 kgf, bench reference 83.5 kgf at 80% throttle |
 
-Open verification: welded joints need heat treatment after welding; motor short-duration rating needs a bench test.
+Open verification: post-weld strength, fatigue, resonance and motor overload endurance.
 
 ![OC-1 frame stress, parachute opening](oc-1/stress.png)
 
@@ -63,10 +63,10 @@ Open verification: welded joints need heat treatment after welding; motor short-
 | Cruise power | 16.5 kW loaded, 6.2 kW empty |
 | Span | 5.12 m |
 | One motor failed | 88.0% of available thrust (90.4% stressed case), limit 95% |
-| 10 mph headwind | 0.29 mi short of 10 mi |
+| 10 mph headwind on loaded leg | 0.14 mi short nominal, 0.29 mi short stressed |
 | Delivered price with ground kit | $12,655 |
 
-Open verification: thrust and power tables need a stand test; headwind case needs a larger battery or shorter route.
+Open verification: rider restraint, structural proof loads and motor performance under sustained load.
 
 ![Hang-on plan, front and side](hang-on/three-view.png)
 
@@ -82,14 +82,14 @@ Bolted 6061-T6. No welding.
 
 | | |
 |---|---|
-| Part numbers | 66 (68 IDs) |
+| Part families | 66, comprising 68 distinct part IDs |
 | Parts placed | 152, 0 clashes |
 | Load cases | 167 |
 | Peak stress, 4 g one-foot landing | 153 MPa, yield 241 MPa |
-| Lowest margin, 1.5 factor on flight and landing cases | members +0.14, joints +0.09, panels +0.14, fittings +0.10 |
+| Lowest margin of safety, requirement ≥ 0 | members +0.14, joints +0.09, panels +0.14, fittings +0.10 |
 | Drawing sheets | 74 |
 
-Open verification: bolted-joint slip and fatigue need coupon tests.
+Open verification: physical load tests and local floor and head-guard loads.
 
 ![S-ZERO margins](s-zero-frame/margins.png)
 
