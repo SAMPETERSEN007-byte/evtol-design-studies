@@ -1,9 +1,7 @@
 ISO-10303-21;
 HEADER;
-FILE_DESCRIPTION(('Open CASCADE Model'),'2;1');
-FILE_NAME('SZ-100_frame_gear','2026-12-24T11:10:02',('Author'),(
-    'Open CASCADE'),'Open CASCADE STEP processor 7.8','build123d',
-  'Unknown');
+FILE_DESCRIPTION(('Concept model, mm'),'2;1');
+FILE_NAME('SZ-1 frame rev B','2026-12-26T00:00:00',('Sam Petersen'),('evtol-design-studies'),'Open CASCADE STEP processor','build123d','calculated design, not built');
 FILE_SCHEMA(('AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }'));
 ENDSEC;
 DATA;

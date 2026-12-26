@@ -1,0 +1,27 @@
+item,check,load_ult_N,capacity_N,MS,case,model,note
+Dash corner block + PDV lower end,PDV screws 2 x M8 10.9 single shear on As (thread in the shear plane),14000,47199,2.37,"4 g one-foot landing at (445, 300, 20) mm",bolted 2e7,"corner force from PDV + strip X-bars summed at the node: |F| 14000 N (x -8547, y 2967, z 10684)"
+Dash corner block + PDV lower end,"PDV lap leg bearing at 2 screws (4 mm, 6061-T6 angle)",14000,35712,1.55,"4 g one-foot landing at (445, 300, 20) mm",bolted 2e7,
+Dash corner block + PDV lower end,PDV net section at the first screw (L40x40x4 - 8.2 x 4),14000,71054,4.08,"4 g one-foot landing at (445, 300, 20) mm",bolted 2e7,
+Dash corner block + PDV lower end,"tapped M8 in block: thread shear 2 x 0.5 pi d L_e (L_e 14.4) x Fsu, against screw tension",475,67316,140.76,"4 g one-foot landing at (445, 300, 20) mm",bolted 2e7,screw tension = force normal to the seat
+Dash corner block + PDV lower end,"cross bolts: worst bolt-gusset bearing (6 mm 6061-T6), direct/4 + moment couple",6523,29136,3.47,"4 g one-foot landing at (445, 300, 20) mm",bolted 2e7,M_y 503 N m on gusset spacing 66
+Dash corner block + PDV lower end,cross bolts: worst bolt double shear on shank (2 planes),13046,64822,3.97,"4 g one-foot landing at (445, 300, 20) mm",bolted 2e7,
+Dash corner block + PDV lower end,cross bolts: x load (along bolts) against 2 x preload (no gapping),8547,27500,2.22,"4 g one-foot landing at (445, 300, 20) mm",bolted 2e7,"preload 22 N m dry, K 0.2: physical torque-tension check recommended"
+Dash corner block + PDV lower end,"block bearing on the post top end (z load, annulus T60x5)",10684,333480,30.21,"4 g one-foot landing at (445, 300, 20) mm",bolted 2e7,conservative: ignores the bolts
+PDV upper end at TH,M8 single shear on As,5260,23600,3.49,"4 g one-foot landing at (445, -300, 20) mm",bolted 2e7,
+PDV upper end at TH,PDV 4 mm leg bearing,5260,17856,2.39,"4 g one-foot landing at (445, -300, 20) mm",bolted 2e7,
+PDV upper end at TH,"TH near wall bearing, 1 x 1.5 mm (single shear stack PDV + web + wall)",5260,6696,0.27,"4 g one-foot landing at (445, -300, 20) mm",bolted 2e7,
+Dash edge angle PDV,"Euler buckling, pin-ended L 288 (strip restrains it further)",8379,151486,17.08,"4 g one-foot landing at (445, -300, 20) mm",bolted 2e7,
+Gear lateral strut SK/SL,"rod Euler buckling, pin-ended eye-to-eye 505",1452,8594,4.92,4 g on side -1 feet + 0.5 g drift,bolted 2e7,
+Gear lateral strut SK/SL,"rod tension, tap-drill section d 6.8 bore",2002,43163,20.56,4 g on side 1 feet + 0.5 g drift,bolted 2e7,
+Gear lateral strut SK/SL,"rod-end static rating C0 (SKF SA 8 E, distributor data)",2002,12900,5.44,4 g on side 1 feet + 0.5 g drift,bolted 2e7,
+Gear lateral strut SK/SL,rod-end M8 shank thread in rod: 0.5 pi d L_e x Fsu,2002,33175,15.57,4 g on side 1 feet + 0.5 g drift,bolted 2e7,
+Gear lateral strut SK/SL,"eye bolt M8 bending across the 40 gap (no credit for clamp), sigma vs Rp0.2 940",398,940,1.36,4 g on side 1 feet + 0.5 g drift,bolted 2e7,"load in MPa, not N"
+Gear lateral strut SK/SL,eye bolt M8 double shear (shank),2002,64822,31.37,4 g on side 1 feet + 0.5 g drift,bolted 2e7,
+Gear lateral strut SK/SL,"tab bearing at eye, 2 x 4 mm",2002,38848,18.4,4 g on side 1 feet + 0.5 g drift,bolted 2e7,
+Gear lateral strut SK/SL,tab to tube 2 x M6 double shear,2002,72925,35.42,4 g on side 1 feet + 0.5 g drift,bolted 2e7,
+Gear lateral strut SK/SL,"gear leg wall bearing at tab bolts (wall 1.5, 2 walls x 2 bolts)",2002,20088,9.03,4 g on side 1 feet + 0.5 g drift,bolted 2e7,
+"Gear crossing (runner / saddle / cross tube, 1 x M8 vertical)",M8 single shear on shank at each interface,1529,32411,20.2,4 g on side 1 feet + 0.5 g drift,bolted 2e7,
+"Gear crossing (runner / saddle / cross tube, 1 x M8 vertical)","T40 wall bearing at the M8, 1 wall 2 (runner and cross tube stay T40x2)",1529,8928,4.84,4 g on side 1 feet + 0.5 g drift,bolted 2e7,
+"Gear crossing (runner / saddle / cross tube, 1 x M8 vertical)","M8 tension: preload + separating load (preload 13.75 kN, 22 N m K 0.2)",14302,34404,1.41,4 g on side 1 feet + 0.5 g drift,bolted 2e7,against proof 0.94 Rp0.2 x As (no yield of the bolt)
+"Gear crossing (runner / saddle / cross tube, 1 x M8 vertical)",crush sleeve 12x2 compression at preload,13750,15142,0.1,,,"two sleeves in series, each sees the full preload"
+"Gear crossing (runner / saddle / cross tube, 1 x M8 vertical)",saddle rocking moment against the no-gapping limit P w / 6 (moment in N mm),42111,87985,1.09,"4 g one-foot landing at (445, 300, 20) mm",bolted 2e7,preload must be verified: torque-tension is a physical test

@@ -1,0 +1,321 @@
+part,material,density_g_cc,volume_cc,mass_kg,budget_group,basis
+Cockpit_A01_01_TL_to_RL,6061-T6,2.7,46.88,0.1368,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_02_TR_to_RR,6061-T6,2.7,46.88,0.1368,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_03_RL_to_SL,6061-T6,2.7,93.4,0.2725,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_04_RR_to_SR,6061-T6,2.7,93.4,0.2725,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_05_SL_to_PL,6061-T6,2.7,164.28,0.4793,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_06_SR_to_PR,6061-T6,2.7,164.28,0.4793,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_07_PL_to_FL,6061-T6,2.7,123.49,0.3603,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_08_PR_to_FR,6061-T6,2.7,123.49,0.3603,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_09_FL_to_NL,6061-T6,2.7,55.5,0.1619,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_10_FR_to_NR,6061-T6,2.7,55.5,0.1619,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_11_TL_to_AL,6061-T6,2.7,167.43,0.4885,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_12_TR_to_AR,6061-T6,2.7,167.43,0.4885,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_13_AL_to_BL,6061-T6,2.7,161.62,0.4716,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_14_AR_to_BR,6061-T6,2.7,161.62,0.4716,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_15_BL_to_HL,6061-T6,2.7,122.44,0.3572,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_16_BR_to_HR,6061-T6,2.7,122.44,0.3572,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_17_HL_to_NL,6061-T6,2.7,55.64,0.1623,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_18_HR_to_NR,6061-T6,2.7,55.64,0.1623,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_19_TL_to_KL,6061-T6,2.7,157.73,0.4602,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_20_TR_to_KR,6061-T6,2.7,157.73,0.4602,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_21_KL_to_CL,6061-T6,2.7,115.05,0.3357,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_22_KR_to_CR,6061-T6,2.7,115.05,0.3357,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_23_CL_to_NL,6061-T6,2.7,217.38,0.6343,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_24_CR_to_NR,6061-T6,2.7,217.38,0.6343,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_25_AL_to_SL,6061-T6,2.7,95.96,0.28,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_26_AR_to_SR,6061-T6,2.7,95.96,0.28,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_27_SL_to_KL,6061-T6,2.7,84.99,0.248,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_28_SR_to_KR,6061-T6,2.7,84.99,0.248,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_29_BL_to_PL,6061-T6,2.7,79.85,0.233,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_30_BR_to_PR,6061-T6,2.7,79.85,0.233,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_31_RL_to_AL,6061-T6,2.7,127.36,0.3716,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_32_RR_to_AR,6061-T6,2.7,127.36,0.3716,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_33_BL_to_FL,6061-T6,2.7,99.35,0.2899,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_34_BR_to_FR,6061-T6,2.7,99.35,0.2899,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_35_KL_to_KR,6061-T6,2.7,61.45,0.1793,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_36_CL_to_CR,6061-T6,2.7,58.02,0.1693,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_37_AL_to_AR,6061-T6,2.7,107.06,0.3124,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_38_BL_to_BR,6061-T6,2.7,106.43,0.3105,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_39_NL_to_NR,6061-T6,2.7,28.83,0.0841,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_40_AL_to_PL,6061-T6,2.7,144.13,0.4205,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_41_AR_to_PR,6061-T6,2.7,144.13,0.4205,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_42_RL_to_RR,6061-T6,2.7,47.85,0.1396,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_43_FL_to_FR,6061-T6,2.7,49.53,0.1445,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Cockpit_A01_44_TL_to_TR,6061-T6,2.7,31.94,0.0932,cockpit + seat,A01 13.76 kg frame shared by tube volume
+Seat_rail_L,6061-T6,2.7,78.52,0.212,cockpit + seat,volume x density
+Seat_rail_R,6061-T6,2.7,78.52,0.212,cockpit + seat,volume x density
+Seat_shell,carbon,1.55,11154.67,4.386,cockpit + seat,envelope; seat budget 18.57-13.76 less seat rails
+Rail_L2_CF70x2,carbon,1.55,2383.41,3.6943,arms and fittings,volume x density
+RailCap_L2_aft,6061-T6,2.7,12.21,0.033,arms and fittings,volume x density
+RailCap_L2_fwd,6061-T6,2.7,12.21,0.033,arms and fittings,volume x density
+Rail_L1_CF70x2,carbon,1.55,2383.41,3.6943,arms and fittings,volume x density
+RailCap_L1_aft,6061-T6,2.7,12.21,0.033,arms and fittings,volume x density
+RailCap_L1_fwd,6061-T6,2.7,12.21,0.033,arms and fittings,volume x density
+Rail_R1_CF70x2,carbon,1.55,2383.41,3.6943,arms and fittings,volume x density
+RailCap_R1_aft,6061-T6,2.7,12.21,0.033,arms and fittings,volume x density
+RailCap_R1_fwd,6061-T6,2.7,12.21,0.033,arms and fittings,volume x density
+Rail_R2_CF70x2,carbon,1.55,2383.41,3.6943,arms and fittings,volume x density
+RailCap_R2_aft,6061-T6,2.7,12.21,0.033,arms and fittings,volume x density
+RailCap_R2_fwd,6061-T6,2.7,12.21,0.033,arms and fittings,volume x density
+Beam_FL_CF60x2,carbon,1.55,751.41,1.1647,arms and fittings,volume x density
+Hardpoint_FL,6061-T6,2.7,76.67,0.207,arms and fittings,volume x density
+Saddle_F_L1,6061-T6,2.7,146.29,0.395,arms and fittings,volume x density
+Saddle_F_L2,6061-T6,2.7,146.29,0.395,arms and fittings,volume x density
+Strut_FL_CF40,carbon,1.55,121.93,0.189,arms and fittings,volume x density
+StrutTop_FL,6061-T6,2.7,18.99,0.0513,arms and fittings,volume x density
+Beam_AL_CF60x2,carbon,1.55,751.41,1.1647,arms and fittings,volume x density
+Hardpoint_AL,6061-T6,2.7,76.67,0.207,arms and fittings,volume x density
+Saddle_A_L1,6061-T6,2.7,146.29,0.395,arms and fittings,volume x density
+Saddle_A_L2,6061-T6,2.7,146.29,0.395,arms and fittings,volume x density
+Strut_AL_CF40,carbon,1.55,124.24,0.1926,arms and fittings,volume x density
+StrutTop_AL,6061-T6,2.7,19.0,0.0513,arms and fittings,volume x density
+Tie_AL_CF60,carbon,1.55,533.74,0.8273,arms and fittings,volume x density
+Saddle_AT_L1,6061-T6,2.7,146.29,0.395,arms and fittings,volume x density
+Saddle_AT_L2,6061-T6,2.7,146.29,0.395,arms and fittings,volume x density
+Tie_FL_CF60,carbon,1.55,533.74,0.8273,arms and fittings,volume x density
+Saddle_FT_L1,6061-T6,2.7,146.29,0.395,arms and fittings,volume x density
+Saddle_FT_L2,6061-T6,2.7,146.29,0.395,arms and fittings,volume x density
+Diag_AL_CF40,carbon,1.55,405.33,0.6283,arms and fittings,volume x density
+DiagEnd_ALi,6061-T6,2.7,19.0,0.0513,arms and fittings,volume x density
+DiagEnd_ALo,6061-T6,2.7,19.0,0.0513,arms and fittings,volume x density
+Diag_FL_CF40,carbon,1.55,406.7,0.6304,arms and fittings,volume x density
+DiagEnd_FLi,6061-T6,2.7,19.0,0.0513,arms and fittings,volume x density
+DiagEnd_FLo,6061-T6,2.7,19.0,0.0513,arms and fittings,volume x density
+FloorNode_BL,6061-T6,2.7,42.21,0.114,arms and fittings,volume x density
+FloorNode_AL,6061-T6,2.7,42.21,0.114,arms and fittings,volume x density
+Beam_FR_CF60x2,carbon,1.55,751.41,1.1647,arms and fittings,volume x density
+Hardpoint_FR,6061-T6,2.7,76.67,0.207,arms and fittings,volume x density
+Saddle_F_R1,6061-T6,2.7,146.29,0.395,arms and fittings,volume x density
+Saddle_F_R2,6061-T6,2.7,146.29,0.395,arms and fittings,volume x density
+Strut_FR_CF40,carbon,1.55,121.93,0.189,arms and fittings,volume x density
+StrutTop_FR,6061-T6,2.7,18.99,0.0513,arms and fittings,volume x density
+Beam_AR_CF60x2,carbon,1.55,751.41,1.1647,arms and fittings,volume x density
+Hardpoint_AR,6061-T6,2.7,76.67,0.207,arms and fittings,volume x density
+Saddle_A_R1,6061-T6,2.7,146.29,0.395,arms and fittings,volume x density
+Saddle_A_R2,6061-T6,2.7,146.29,0.395,arms and fittings,volume x density
+Strut_AR_CF40,carbon,1.55,124.24,0.1926,arms and fittings,volume x density
+StrutTop_AR,6061-T6,2.7,19.0,0.0513,arms and fittings,volume x density
+Tie_AR_CF60,carbon,1.55,533.74,0.8273,arms and fittings,volume x density
+Saddle_AT_R1,6061-T6,2.7,146.29,0.395,arms and fittings,volume x density
+Saddle_AT_R2,6061-T6,2.7,146.29,0.395,arms and fittings,volume x density
+Tie_FR_CF60,carbon,1.55,533.74,0.8273,arms and fittings,volume x density
+Saddle_FT_R1,6061-T6,2.7,146.29,0.395,arms and fittings,volume x density
+Saddle_FT_R2,6061-T6,2.7,146.29,0.395,arms and fittings,volume x density
+Diag_AR_CF40,carbon,1.55,405.33,0.6283,arms and fittings,volume x density
+DiagEnd_ARi,6061-T6,2.7,19.0,0.0513,arms and fittings,volume x density
+DiagEnd_ARo,6061-T6,2.7,19.0,0.0513,arms and fittings,volume x density
+Diag_FR_CF40,carbon,1.55,406.7,0.6304,arms and fittings,volume x density
+DiagEnd_FRi,6061-T6,2.7,19.0,0.0513,arms and fittings,volume x density
+DiagEnd_FRo,6061-T6,2.7,19.0,0.0513,arms and fittings,volume x density
+FloorNode_BR,6061-T6,2.7,42.21,0.114,arms and fittings,volume x density
+FloorNode_AR,6061-T6,2.7,42.21,0.114,arms and fittings,volume x density
+Guard_L_bottom_rail,carbon,1.55,139.68,0.2165,rotor guard (not in budget),volume x density
+Guard_L_top_rail,carbon,1.55,139.68,0.2165,rotor guard (not in budget),volume x density
+Guard_L_post__1150,carbon,1.55,31.34,0.0486,rotor guard (not in budget),volume x density
+Guard_L_post__340,carbon,1.55,31.34,0.0486,rotor guard (not in budget),volume x density
+Guard_L_post__369,carbon,1.55,31.34,0.0486,rotor guard (not in budget),volume x density
+Guard_L_post__1190,carbon,1.55,31.34,0.0486,rotor guard (not in budget),volume x density
+Guard_L_foot__340,6061-T6,2.7,7.0,0.0189,rotor guard (not in budget),volume x density
+Guard_L_foot__369,6061-T6,2.7,7.0,0.0189,rotor guard (not in budget),volume x density
+Guard_L_standoff_K,carbon,1.55,8.77,0.0136,rotor guard (not in budget),volume x density
+Guard_L_standoff_C,carbon,1.55,9.26,0.0143,rotor guard (not in budget),volume x density
+Guard_L_standoff_R,carbon,1.55,20.05,0.0311,rotor guard (not in budget),volume x density
+Guard_L_standoff_F,carbon,1.55,20.79,0.0322,rotor guard (not in budget),volume x density
+Guard_L_net,guard net,,1217.76,0.3188,rotor guard (not in budget),envelope; aramid net 0.25 kg/m2 x 1.28 m2
+Guard_R_bottom_rail,carbon,1.55,139.68,0.2165,rotor guard (not in budget),volume x density
+Guard_R_top_rail,carbon,1.55,139.68,0.2165,rotor guard (not in budget),volume x density
+Guard_R_post__1150,carbon,1.55,31.34,0.0486,rotor guard (not in budget),volume x density
+Guard_R_post__340,carbon,1.55,31.34,0.0486,rotor guard (not in budget),volume x density
+Guard_R_post__369,carbon,1.55,31.34,0.0486,rotor guard (not in budget),volume x density
+Guard_R_post__1190,carbon,1.55,31.34,0.0486,rotor guard (not in budget),volume x density
+Guard_R_foot__340,6061-T6,2.7,7.0,0.0189,rotor guard (not in budget),volume x density
+Guard_R_foot__369,6061-T6,2.7,7.0,0.0189,rotor guard (not in budget),volume x density
+Guard_R_standoff_K,carbon,1.55,8.77,0.0136,rotor guard (not in budget),volume x density
+Guard_R_standoff_C,carbon,1.55,9.26,0.0144,rotor guard (not in budget),volume x density
+Guard_R_standoff_R,carbon,1.55,20.05,0.0311,rotor guard (not in budget),volume x density
+Guard_R_standoff_F,carbon,1.55,20.79,0.0322,rotor guard (not in budget),volume x density
+Guard_R_net,guard net,,1217.76,0.3188,rotor guard (not in budget),envelope; aramid net 0.25 kg/m2 x 1.28 m2
+Mount_S01,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S01_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S01,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S01,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S01_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S01_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S01_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S02,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S02_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S02,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S02,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S02_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S02_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S02_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S03,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S03_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S03,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S03,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S03_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S03_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S03_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S04,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S04_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S04,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S04,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S04_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S04_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S04_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S05,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S05_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S05,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S05,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S05_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S05_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S05_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S06,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S06_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S06,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S06,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S06_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S06_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S06_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S07,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S07_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S07,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S07,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S07_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S07_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S07_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S08,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S08_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S08,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S08,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S08_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S08_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S08_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S09,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S09_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S09,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S09,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S09_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S09_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S09_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S10,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S10_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S10,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S10,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S10_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S10_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S10_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S11,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S11_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S11,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S11,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S11_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S11_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S11_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S12,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S12_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S12,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S12,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S12_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S12_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S12_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S13,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S13_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S13,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S13,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S13_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S13_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S13_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S14,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S14_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S14,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S14,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S14_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S14_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S14_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S15,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S15_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S15,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S15,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S15_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S15_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S15_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S16,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S16_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S16,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S16,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S16_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S16_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S16_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S17,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S17_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S17,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S17,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S17_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S17_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S17_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S18,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S18_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S18,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S18,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S18_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S18_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S18_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S19,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S19_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S19,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S19,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S19_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S19_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S19_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Mount_S20,6061-T6,2.7,97.44,0.2631,arms and fittings,volume x density
+Motor_S20_A12XL_24S,motor,,1077.57,1.9,drives,envelope; kit 2.80 kg published minus prop 0.5 and ESC 0.4 estimates
+ESC_S20,electronics,,814.52,0.4,drives,envelope; estimate
+ESCstrap_S20,6061-T6,2.7,6.75,0.0182,arms and fittings,volume x density
+Prop_S20_hub,prop,,235.9,0.1,drives,envelope; MF4918P estimate
+Prop_S20_blade_a,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+Prop_S20_blade_b,prop,,199.03,0.2,drives,envelope; MF4918P estimate
+FCU_A,electronics,,789.6,1.025,flight electronics (dual),envelope; budget
+FCU_B,electronics,,789.6,1.025,flight electronics (dual),envelope; budget
+Avionics_shelf,6061-T6,2.7,190.0,0.3,flight electronics (dual),budget share (shelf)
+Skid_L_AL40x1_5,6061-T6,2.7,377.37,1.0189,landing gear,volume x density
+GearLeg_FL_AL38x1_5,6061-T6,2.7,71.05,0.1918,landing gear,volume x density
+SkidClamp_FL,6061-T6,2.7,71.67,0.1935,landing gear,volume x density
+GearLeg_AL_AL38x1_5,6061-T6,2.7,71.05,0.1918,landing gear,volume x density
+SkidClamp_AL,6061-T6,2.7,71.67,0.1935,landing gear,volume x density
+SkidCap_L_aft,6061-T6,2.7,3.77,0.0102,landing gear,volume x density
+SkidCap_L_fwd,6061-T6,2.7,3.77,0.0102,landing gear,volume x density
+Skid_R_AL40x1_5,6061-T6,2.7,377.37,1.0189,landing gear,volume x density
+GearLeg_FR_AL38x1_5,6061-T6,2.7,71.05,0.1918,landing gear,volume x density
+SkidClamp_FR,6061-T6,2.7,71.67,0.1935,landing gear,volume x density
+GearLeg_AR_AL38x1_5,6061-T6,2.7,71.05,0.1918,landing gear,volume x density
+SkidClamp_AR,6061-T6,2.7,71.67,0.1935,landing gear,volume x density
+SkidCap_R_aft,6061-T6,2.7,3.77,0.0102,landing gear,volume x density
+SkidCap_R_fwd,6061-T6,2.7,3.77,0.0102,landing gear,volume x density
+Battery_EVE50PL_23S41P,battery,,43989.46,78.36,battery (cells + case),943 cells x 69 g = 65.07 kg + case 13.29 kg
+Battery_tray_CF,carbon,1.55,1003.43,1.5553,"battery tray, bands, fans",volume x density
+Battery_band_1,6061-T6,2.7,116.78,0.3153,"battery tray, bands, fans",volume x density
+Battery_hanger_1L,6061-T6,2.7,13.68,0.0369,"battery tray, bands, fans",volume x density
+Battery_hanger_1R,6061-T6,2.7,13.68,0.0369,"battery tray, bands, fans",volume x density
+Battery_band_2,6061-T6,2.7,116.78,0.3153,"battery tray, bands, fans",volume x density
+Battery_hanger_2L,6061-T6,2.7,5.54,0.015,"battery tray, bands, fans",volume x density
+Battery_hanger_2R,6061-T6,2.7,5.54,0.015,"battery tray, bands, fans",volume x density
+Battery_fan_L,fan,,335.57,0.18,"battery tray, bands, fans",envelope; estimate
+Battery_fan_R,fan,,335.57,0.18,"battery tray, bands, fans",envelope; estimate
+Loom_L2,electronics,,1348.28,0.9689,wiring loom,envelope; 5.92 kg budget shared by length
+Loom_L1,electronics,,1348.28,0.9689,wiring loom,envelope; 5.92 kg budget shared by length
+Loom_R1,electronics,,1348.28,0.9689,wiring loom,envelope; 5.92 kg budget shared by length
+Loom_R2,electronics,,1348.28,0.9689,wiring loom,envelope; 5.92 kg budget shared by length
+Loom_beam_FL,electronics,,896.59,0.3624,wiring loom,envelope; 5.92 kg budget shared by length
+Loom_drop_FL,electronics,,180.96,0.0731,wiring loom,envelope; 5.92 kg budget shared by length
+Loom_beam_AL,electronics,,896.59,0.3624,wiring loom,envelope; 5.92 kg budget shared by length
+Loom_drop_AL,electronics,,180.96,0.0731,wiring loom,envelope; 5.92 kg budget shared by length
+Loom_floor_L,electronics,,320.74,0.1297,wiring loom,envelope; 5.92 kg budget shared by length
+Loom_pack_L,electronics,,52.7,0.0213,wiring loom,envelope; 5.92 kg budget shared by length
+Loom_beam_FR,electronics,,896.59,0.3624,wiring loom,envelope; 5.92 kg budget shared by length
+Loom_drop_FR,electronics,,180.96,0.0731,wiring loom,envelope; 5.92 kg budget shared by length
+Loom_beam_AR,electronics,,896.59,0.3624,wiring loom,envelope; 5.92 kg budget shared by length
+Loom_drop_AR,electronics,,180.96,0.0731,wiring loom,envelope; 5.92 kg budget shared by length
+Loom_floor_R,electronics,,320.74,0.1297,wiring loom,envelope; 5.92 kg budget shared by length
+Loom_pack_R,electronics,,52.7,0.0213,wiring loom,envelope; 5.92 kg budget shared by length
