@@ -1,0 +1,18 @@
+panel,name,t,bay_a,bay_b,q_ult_N_per_mm,governing_case,model,tau_cr_MPa,MS_shear_rupture,MS_shear_buckling,edge,edge_length,V_edge_ult_N,rivets,M6,M8,rivet_type,cap_per_rivet_N,edge_capacity_N,MS_edge,MS_min
+SZ-153,Floor panel PF,1.6,850.0,600.0,2.0,"4 g on 1 feet ((445.0, -300.0, 20.0),)",bolted 2e7,3.39,98.08,1.71,cross-member end (each),600.0,1201,10.0,0,0,Al/steel 4.8,1150,11500,8.57,1.71
+SZ-153,Floor panel PF,1.6,850.0,600.0,2.0,"4 g on 1 feet ((445.0, -300.0, 20.0),)",bolted 2e7,3.39,98.08,1.71,side L2 (each),850.0,1702,13.0,0,0,Al/steel 4.8,1150,14950,7.78,1.71
+SZ-154,Head guard panel PE,1.6,697.2,600.0,3.26,roof crush lateral,bolted 2e7,3.84,59.82,0.88,cross-member end (each),600.0,1957,10.0,0,0,Al/steel 4.8,1150,11500,4.88,0.88
+SZ-154,Head guard panel PE,1.6,697.2,600.0,3.26,roof crush lateral,bolted 2e7,3.84,59.82,0.88,side W1 (each),697.2,2274,10.0,0,0,Al/steel 4.8,1150,11500,4.06,0.88
+SZ-155,Roof panel PR,1.0,650.7,600.0,1.34,"4 g on 1 feet ((-445.0, 300.0, 20.0),)",bolted 2e7,1.58,91.49,0.18,cross-member end (each),600.0,804,10.0,0,0,Al/steel 4.8,1150,11500,13.3,0.18
+SZ-155,Roof panel PR,1.0,650.7,600.0,1.34,"4 g on 1 feet ((-445.0, 300.0, 20.0),)",bolted 2e7,1.58,91.49,0.18,side W2 (each),650.7,872,9.0,0,0,Al/steel 4.8,1150,10350,10.86,0.18
+SZ-156,Rear bulkhead panel PA,1.6,297.7,600.0,6.17,"4 g on 1 feet ((445.0, -300.0, 20.0),)",rigid,11.87,31.13,2.08,rear carry CR,600.0,3705,10.0,0,0,Al/steel 4.8,1150,11500,2.1,2.08
+SZ-156,Rear bulkhead panel PA,1.6,297.7,600.0,6.17,"4 g on 1 feet ((445.0, -300.0, 20.0),)",rigid,11.87,31.13,2.08,upper tie TE,600.0,3705,10.0,0,0,Al/steel 4.8,1150,11500,2.1,2.08
+SZ-156,Rear bulkhead panel PA,1.6,297.7,600.0,6.17,"4 g on 1 feet ((445.0, -300.0, 20.0),)",rigid,11.87,31.13,2.08,flange to AE plate (each),297.7,1838,3.0,2.0,0,Al/steel 4.8,1150,9613,4.23,2.08
+SZ-157,Dash strip PDS left,1.6,288.1,160.0,43.28,"4 g on 1 feet ((445.0, -300.0, 20.0),)",bolted 2e7,42.72,3.58,0.58,US stub,160.0,6924,4.0,0,0,A2/A2 4.8,2517,10067,0.45,0.45
+SZ-157,Dash strip PDS left,1.6,288.1,160.0,43.28,"4 g on 1 feet ((445.0, -300.0, 20.0),)",bolted 2e7,42.72,3.58,0.58,TH,160.0,6924,2.0,0,1.0,A2/A2 4.8,2517,9142,0.32,0.32
+SZ-157,Dash strip PDS left,1.6,288.1,160.0,43.28,"4 g on 1 feet ((445.0, -300.0, 20.0),)",bolted 2e7,42.72,3.58,0.58,DH plate flange,288.1,12470,2.0,3.0,0,A2/A2 4.8,2517,14278,0.14,0.14
+SZ-157,Dash strip PDS left,1.6,288.1,160.0,43.28,"4 g on 1 feet ((445.0, -300.0, 20.0),)",bolted 2e7,42.72,3.58,0.58,PDV edge,288.1,12470,8.0,0,0,A2/A2 4.8,2517,20133,0.61,0.58
+SZ-158,Dash strip PDS right,1.6,288.1,160.0,42.26,"4 g on 1 feet ((445.0, 300.0, 20.0),)",bolted 2e7,42.72,3.69,0.62,US stub,160.0,6762,4.0,0,0,A2/A2 4.8,2517,10067,0.49,0.49
+SZ-158,Dash strip PDS right,1.6,288.1,160.0,42.26,"4 g on 1 feet ((445.0, 300.0, 20.0),)",bolted 2e7,42.72,3.69,0.62,TH,160.0,6762,2.0,0,1.0,A2/A2 4.8,2517,9142,0.35,0.35
+SZ-158,Dash strip PDS right,1.6,288.1,160.0,42.26,"4 g on 1 feet ((445.0, 300.0, 20.0),)",bolted 2e7,42.72,3.69,0.62,DH plate flange,288.1,12178,2.0,3.0,0,A2/A2 4.8,2517,14278,0.17,0.17
+SZ-158,Dash strip PDS right,1.6,288.1,160.0,42.26,"4 g on 1 feet ((445.0, 300.0, 20.0),)",bolted 2e7,42.72,3.69,0.62,PDV edge,288.1,12178,8.0,0,0,A2/A2 4.8,2517,20133,0.65,0.62
