@@ -50,7 +50,7 @@ Open verification: welded joints need heat treatment after welding; motor short-
 
 ![OC-1 cockpit and systems](oc-1/cockpit.png)
 
-[STEP](oc-1/OC-1_rev_B.step) · [Drawings](oc-1/drawings.pdf) · [Parts and prices](oc-1/bom.csv) · [Cut list](oc-1/cutlist.csv) · [Mass](oc-1/mass.csv) · [Tube margins](oc-1/margins-members.csv) · [Bracket margins](oc-1/margins-brackets.csv) · [Modes](oc-1/modes.csv) · [Fatigue](oc-1/fatigue.csv)
+[STEP](oc-1/OC-1_rev_B.step) · [USDZ](oc-1/OC-1_rev_B.usdz) · [Drawings](oc-1/drawings.pdf) · [Parts and prices](oc-1/bom.csv) · [Cut list](oc-1/cutlist.csv) · [Mass](oc-1/mass.csv) · [Tube margins](oc-1/margins-members.csv) · [Bracket margins](oc-1/margins-brackets.csv) · [Modes](oc-1/modes.csv) · [Fatigue](oc-1/fatigue.csv)
 
 ## Hang-on
 
@@ -72,7 +72,7 @@ Open verification: thrust and power tables need a stand test; headwind case need
 
 <img src="hang-on/energy.png" width="49%" alt="Hang-on energy per mile against speed"> <img src="hang-on/mass.png" width="49%" alt="Hang-on mass by subsystem">
 
-[STEP](hang-on/Hang-on.step) · [Drawings](hang-on/drawings.pdf) · [Parts and prices](hang-on/bom.csv)
+[STEP](hang-on/Hang-on.step) · [USDZ](hang-on/Hang-on.usdz) · [Drawings](hang-on/drawings.pdf) · [Parts and prices](hang-on/bom.csv)
 
 ## S-ZERO frame and landing gear
 
@@ -93,9 +93,9 @@ Open verification: bolted-joint slip and fatigue need coupon tests.
 
 ![S-ZERO margins](s-zero-frame/margins.png)
 
-[STEP](s-zero-frame/S-ZERO_frame.step) · [Drawings](s-zero-frame/frame-drawings.pdf) · [Tube cut list](s-zero-frame/tube-cutlist.csv) · [Fasteners](s-zero-frame/fasteners.csv) · Margins: [members](s-zero-frame/margins-members.csv), [joints](s-zero-frame/margins-joints.csv), [panels](s-zero-frame/margins-panels.csv), [fittings](s-zero-frame/margins-fittings.csv)
+[STEP](s-zero-frame/S-ZERO_frame.step) · [USDZ](s-zero-frame/S-ZERO_frame.usdz) · [Drawings](s-zero-frame/frame-drawings.pdf) · [Tube cut list](s-zero-frame/tube-cutlist.csv) · [Fasteners](s-zero-frame/fasteners.csv) · Margins: [members](s-zero-frame/margins-members.csv), [joints](s-zero-frame/margins-joints.csv), [panels](s-zero-frame/margins-panels.csv), [fittings](s-zero-frame/margins-fittings.csv)
 
 ---
 
 CAD and analysis: Claude and GPT, major results cross-checked. Brief, constraints and decisions: Sam Petersen.
-STEP AP214, mm, named parts. [CC BY 4.0](LICENSE).
+STEP AP214, mm, named parts. USDZ opens in Quick Look on Mac and iPhone. [CC BY 4.0](LICENSE).
