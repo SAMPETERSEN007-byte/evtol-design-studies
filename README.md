@@ -1,21 +1,21 @@
 # Personal eVTOL design studies
 
-![J9-20, W1-40 and SZ-1 frame](img/hero.png)
+![W1-40 and SZ-1 frame](img/hero.png)
 
-Two single-seat electric VTOL aircraft and one detailed airframe. All results calculated. No hardware or flight testing.
+Single-seat electric VTOL design studies. All results calculated. No hardware or flight testing.
 
-| | J9-20 multicopter | W1-40 lift + cruise |
+| | W1-40 lift + cruise | J9-20 multicopter |
 |---|---|---|
-| Layout | 20 rotors, 1.24 m props, one per station | 12 lift rotors 1.60 m, 1 pusher, 11.5 m wing |
-| Empty, with battery | 223.3 kg | 316.7 kg |
-| Takeoff mass | 318.3 kg | 411.7 kg |
-| Battery | 16.97 kWh, EVE 50PL 23S41P | 20.3 kWh, EVE 50PL 24S47P |
-| Hover power | 36.3 kW | 49.7 kW |
-| Hover time | 25.9 min to depletion, 23.2 min to landing trigger | 100 s hover budget per flight |
-| Range | 21.0 mi at 47 mph, 19.0 mi at 37 mph | 40.0 mi at 62 mph |
-| One motor failed | Survivors inside continuous rating | Inside 50 kgf top of rating band; outside 45 kgf low end |
-| Aircraft parts | $19,681 | $30,655 |
-| Swept size | 6.54 × 5.91 m | 11.54 × 6.33 m |
+| Layout | 12 lift rotors 1.60 m, 1 pusher, 11.5 m wing | 20 rotors, 1.24 m props, one per station |
+| Empty, with battery | 316.7 kg | 223.3 kg |
+| Takeoff mass | 411.7 kg | 318.3 kg |
+| Battery | 20.3 kWh, EVE 50PL 24S47P | 16.97 kWh, EVE 50PL 23S41P |
+| Hover power | 49.7 kW | 36.3 kW |
+| Hover time | 100 s hover budget per flight | 25.9 min to depletion, 23.2 min to landing trigger |
+| Range | 40.0 mi at 62 mph | 21.0 mi at 47 mph, 19.0 mi at 37 mph |
+| One motor failed | Inside 50 kgf top of rating band; outside 45 kgf low end | Survivors inside continuous rating |
+| Aircraft parts | $30,655 | $19,681 |
+| Swept size | 11.54 × 6.33 m | 6.54 × 5.91 m |
 
 Basis: 95 kg pilot, new battery, still air, all motors working. Range: 60 s hover, then cruise to a landing trigger that keeps emergency-descent energy. Figures are the more conservative of two independent models.
 
@@ -25,40 +25,14 @@ Motor-out rule: any single motor lost, at 9 centre-of-gravity positions, every s
 
 | Requirement | Result | Status |
 |---|---|---|
-| J9-20 busiest motor in hover, worst CG ≤ 21.4 kgf | 18.0 kgf | Meets |
-| J9-20 one motor failed, busiest survivor ≤ 21.4 kgf (180 cases) | 20.1 kgf | Meets |
-| J9-20 energy and motor rating to descend after a failure from ≥ 120 m | 138 m | Meets |
-| J9-20 range at 37 mph ≥ 20 mi | 19.0 mi (CAD 10 kg over budget) | Does not meet |
-| W1-40 one motor failed, busiest survivor ≤ 50 kgf | 49.4 kgf | Meets at 50 kgf; fails at the 45 kgf low end of the band |
-| W1-40 acceleration to 1.25 × stall speed within 20 s | 24.1 s | Does not meet |
-| W1-40 pusher clearance at 10° nose-up ≥ 0 | −12 mm | Does not meet |
-| SZ-1 frame margins of safety ≥ 0 | +0.09 | Meets |
-
-## J9-20
-
-![J9-20](j9-20/render.png)
-
-![J9-20 plan, front and side](j9-20/three-view.png)
-
-![J9-20 cockpit, guard, battery and gear](j9-20/cockpit.png)
-
-| | |
-|---|---|
-| Drives | 20 × T-Motor A12XL-24S, MF4918P 49 in props |
-| Battery mass | 78.4 kg, 943 cells (CAD) |
-| Spin directions | 10 CW, 10 CCW, adjacent discs counter-rotate, zero net yaw |
-| Range, worn battery (80% capacity) | 15.1 mi at 37 mph (one model) |
-| Rotor guard | Carbon frame and aramid net each side of the cockpit; static clearance 46 mm to the nearest post, 49 mm to the net |
-| Battery restraint | Lipped tray, end stops and two straps; strength not yet verified |
-| Cockpit | Roofless A01 frame, 34 tubes, 13.76 kg; no rollover protection |
-
-Open verification: complete-frame strength, including local bending where the four cross beams clamp the cockpit uprights 352 mm above the floor nodes (one isolated rail estimate only: 97 MPa root stress, 42 mm tip deflection); blade motion, deflection and occupant reach at the guard; rotor-to-rotor interaction; low-voltage motor thrust; dynamic motor-failure recovery. Range: a 23S44P pack (+5.3 kg) restores 20 mi in one model; not yet checked by the second.
-
-CAD: 362 valid solids in one connected assembly; all 141 specified interfaces in contact. Joint strength and tolerances open.
-
-<img src="j9-20/mass.png" width="60%" alt="J9-20 mass by group">
-
-[STEP](j9-20/J9-20.step) · [USDZ](j9-20/J9-20.usdz) · [General arrangement](j9-20/ga.pdf) · [Mass by part](j9-20/mass.csv) (CAD parts sum to 222.6 kg; the headline uses the larger of CAD and budget per group) · [Motor map](j9-20/motor_map.csv)
+| J9-20 busiest motor in hover, worst CG ≤ 21.4 kgf | Meets | 18.0 kgf |
+| J9-20 one motor failed, busiest survivor ≤ 21.4 kgf (180 cases) | Meets | 20.1 kgf |
+| J9-20 energy and motor rating to descend after a failure from ≥ 120 m | Meets | 138 m |
+| J9-20 range at 37 mph ≥ 20 mi | Does not meet | 19.0 mi (CAD 10 kg over budget) |
+| W1-40 one motor failed, busiest survivor ≤ 50 kgf | Meets at 50 kgf; fails at the 45 kgf low end of the band | 49.4 kgf |
+| W1-40 acceleration to 1.25 × stall speed within 20 s | Does not meet | 24.1 s |
+| W1-40 pusher clearance at 10° nose-up ≥ 0 | Does not meet | −12 mm |
+| SZ-1 frame margins of safety ≥ 0 | Meets | +0.09 |
 
 ## W1-40
 
@@ -96,6 +70,32 @@ Open verification: physical load tests, and local floor and head-guard loads.
 ![SZ-1 margins](sz-1-frame/margins.png)
 
 [STEP](sz-1-frame/SZ-1_frame.step) · [USDZ](sz-1-frame/SZ-1_frame.usdz) · [Drawings](sz-1-frame/frame-drawings.pdf) · [Tube cut list](sz-1-frame/tube-cutlist.csv) · [Fasteners](sz-1-frame/fasteners.csv) · Margins: [members](sz-1-frame/margins-members.csv), [joints](sz-1-frame/margins-joints.csv), [panels](sz-1-frame/margins-panels.csv), [fittings](sz-1-frame/margins-fittings.csv)
+
+## J9-20
+
+![J9-20](j9-20/render.png)
+
+![J9-20 plan, front and side](j9-20/three-view.png)
+
+![J9-20 cockpit, guard, battery and gear](j9-20/cockpit.png)
+
+| | |
+|---|---|
+| Drives | 20 × T-Motor A12XL-24S, MF4918P 49 in props |
+| Battery mass | 78.4 kg, 943 cells (CAD) |
+| Spin directions | 10 CW, 10 CCW, adjacent discs counter-rotate, zero net yaw |
+| Range, worn battery (80% capacity) | 15.1 mi at 37 mph (one model) |
+| Rotor guard | Carbon frame and aramid net each side of the cockpit; static clearance 46 mm to the nearest post, 49 mm to the net |
+| Battery restraint | Lipped tray, end stops and two straps; strength not yet verified |
+| Cockpit | Roofless A01 frame, 34 tubes, 13.76 kg; no rollover protection |
+
+Open verification: complete-frame strength, including local bending where the four cross beams clamp the cockpit uprights 352 mm above the floor nodes (one isolated rail estimate only: 97 MPa root stress, 42 mm tip deflection); blade motion, deflection and occupant reach at the guard; rotor-to-rotor interaction; low-voltage motor thrust; dynamic motor-failure recovery. Range: a 23S44P pack (+5.3 kg) restores 20 mi in one model; not yet checked by the second.
+
+CAD: 362 valid solids in one connected assembly; all 141 specified interfaces in contact. Joint strength and tolerances open.
+
+<img src="j9-20/mass.png" width="60%" alt="J9-20 mass by group">
+
+[STEP](j9-20/J9-20.step) · [USDZ](j9-20/J9-20.usdz) · [General arrangement](j9-20/ga.pdf) · [Mass by part](j9-20/mass.csv) (CAD parts sum to 222.6 kg; the headline uses the larger of CAD and budget per group) · [Motor map](j9-20/motor_map.csv)
 
 ---
 
