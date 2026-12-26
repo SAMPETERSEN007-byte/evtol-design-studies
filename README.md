@@ -2,22 +2,33 @@
 
 ![OC-1 rev B, Hang-on and S-ZERO frame](img/hero.png)
 
-Single-seat electric VTOL. CAD, drawings, mass, performance, structures.
-**Design study. Not built or flown. All figures calculated.**
+Two electric aircraft concepts and one detailed airframe study. All results calculated. No hardware or flight testing.
 
 | | OC-1 rev B | Hang-on |
 |---|---|---|
-| Layout | 8 rotors, 1.6 m props | 6 rotors, 1.6 m props, self-flying |
+| Layout | 8 rotors, 1.6 m props | 6 rotors, 1.6 m props, autonomous operation proposed |
 | Empty, with battery | 193.2 kg | 101.7 kg |
-| Takeoff, 95 kg pilot | 288.2 kg | 196.7 kg |
+| Takeoff mass | 288.2 kg | 196.7 kg |
 | Battery | 7.06 kWh, 28S14P | 7.06 kWh, 28S14P |
 | Hover power | 36.0 kW | 22.1 kW |
-| Hover time, new battery | 10.0 min | — |
-| Mission, new battery | — | 10 mi at 40 mph, still air: 5 mi loaded, 5 mi empty |
+| Hover time | 10.0 min | — |
+| Mission range | — | 10 mi at 40 mph (5 mi loaded, 5 mi empty) |
+| Flight time | 10.0 min | 19 min |
 | Hover thrust per motor | 40.4 of 50 kgf rated (81%) | — |
-| Parts | $26,753 | $10,017 aircraft, $12,655 delivered with ground kit |
+| Aircraft parts | $26,753 | $10,017 |
 | Drawing sheets | 203 | 67 |
-| One motor failed | busiest motor 62.9 kgf (50 continuous, 83.5 max) | 88% of available thrust, limit 95% |
+
+Basis: 95 kg occupant, nominal mass, new battery, still air, all motors working.
+
+### Requirements
+
+| Requirement | Result | |
+|---|---|---|
+| OC-1 minimum static safety factor ≥ 1.50 | 1.57 | Meets |
+| OC-1 hover thrust per motor ≤ 50 kgf | 40.45 kgf | Meets |
+| Hang-on mission ≥ 10 mi | 10 mi + 1.11 mi headroom | Meets |
+| Hang-on one motor failed ≤ 95% of available thrust | 88.0% | Meets |
+| S-ZERO frame margins ≥ 0 | +0.09 | Meets |
 
 ## OC-1 rev B
 
@@ -27,11 +38,17 @@ Single-seat electric VTOL. CAD, drawings, mass, performance, structures.
 |---|---|
 | Load cases | 230 |
 | Frame tubes checked | 112 |
-| Lowest safety factor | 1.65 tube, 1.57 rotor guard (heat-treated 6061-T6) |
+| Minimum static safety factor, heat-treated 6061-T6 | 1.65 tube, 1.57 rotor guard |
 | Swept size | 6.03 × 6.03 m |
+| One motor failed | 62.9 kgf peak, against 50 kgf rated and 83.5 kgf short-duration |
 
-<img src="oc-1/cockpit.png" width="49%" alt="OC-1 cockpit and systems"> <img src="oc-1/stress.png" width="49%" alt="OC-1 frame stress, parachute opening">
+Open verification: welded joints need heat treatment after welding; motor short-duration rating needs a bench test.
+
+![OC-1 frame stress, parachute opening](oc-1/stress.png)
+
 <img src="oc-1/safety-factors.png" width="49%" alt="OC-1 safety factor per tube"> <img src="oc-1/mass.png" width="49%" alt="OC-1 mass by subsystem">
+
+![OC-1 cockpit and systems](oc-1/cockpit.png)
 
 [STEP](oc-1/OC-1_rev_B.step) · [Drawings](oc-1/drawings.pdf) · [Parts and prices](oc-1/bom.csv) · [Cut list](oc-1/cutlist.csv) · [Mass](oc-1/mass.csv) · [Tube margins](oc-1/margins-members.csv) · [Bracket margins](oc-1/margins-brackets.csv) · [Modes](oc-1/modes.csv) · [Fatigue](oc-1/fatigue.csv)
 
@@ -42,9 +59,14 @@ Single-seat electric VTOL. CAD, drawings, mass, performance, structures.
 | | |
 |---|---|
 | Mission energy | 3,930 Wh |
-| Flight time | 19 to 20 min |
+| Flight time | 19 min |
 | Cruise power | 16.5 kW loaded, 6.2 kW empty |
 | Span | 5.12 m |
+| One motor failed | 88.0% of available thrust (90.4% stressed case), limit 95% |
+| 10 mph headwind | 0.29 mi short of 10 mi |
+| Delivered price with ground kit | $12,655 |
+
+Open verification: thrust and power tables need a stand test; headwind case needs a larger battery or shorter route.
 
 ![Hang-on plan, front and side](hang-on/three-view.png)
 
@@ -60,12 +82,14 @@ Bolted 6061-T6. No welding.
 
 | | |
 |---|---|
-| Part numbers | 66 |
+| Part numbers | 66 (68 IDs) |
 | Parts placed | 152, 0 clashes |
 | Load cases | 167 |
 | Peak stress, 4 g one-foot landing | 153 MPa, yield 241 MPa |
-| Lowest margin after 1.5 factor | members +0.14, joints +0.09, panels +0.14, fittings +0.10 |
+| Lowest margin, 1.5 factor on flight and landing cases | members +0.14, joints +0.09, panels +0.14, fittings +0.10 |
 | Drawing sheets | 74 |
+
+Open verification: bolted-joint slip and fatigue need coupon tests.
 
 ![S-ZERO margins](s-zero-frame/margins.png)
 
@@ -74,4 +98,4 @@ Bolted 6061-T6. No welding.
 ---
 
 CAD and analysis: Claude and GPT, major results cross-checked. Brief, constraints and decisions: Sam Petersen.
-STEP AP214, mm, named parts. Opens in Fusion, SolidWorks, Onshape, FreeCAD. [CC BY 4.0](LICENSE).
+STEP AP214, mm, named parts. [CC BY 4.0](LICENSE).
