@@ -17,7 +17,7 @@ Two single-seat electric VTOL aircraft and one detailed airframe. All results ca
 | Aircraft parts | $19,681 | $30,655 |
 | Swept size | 6.54 × 5.91 m | 11.54 × 6.33 m |
 
-Basis: 95 kg pilot, new battery, still air, all motors working. Range: 60 s hover, then cruise to a landing trigger that keeps emergency-descent energy. Figures are the more conservative of two independent models (Claude, GPT).
+Basis: 95 kg pilot, new battery, still air, all motors working. Range: 60 s hover, then cruise to a landing trigger that keeps emergency-descent energy. Figures are the more conservative of two independent models.
 
 ### Requirements
 
@@ -99,5 +99,5 @@ Open verification: physical load tests, and local floor and head-guard loads.
 
 ---
 
-Requirements and design decisions: Sam Petersen. CAD and analysis: Claude and GPT, headline numbers computed independently by both.
+Headline numbers computed with two independent models.
 STEP AP214, mm. USDZ opens in Quick Look on Mac and iPhone. [CC BY 4.0](LICENSE).
